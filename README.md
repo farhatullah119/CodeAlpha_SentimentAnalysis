@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/CodeAlpha-Internship-e76f51" alt="CodeAlpha">
 </p>
 <p align="center">
-  <b>Author:</b> <a href="https://github.com/farhatullah119">farhatullah119</a> &nbsp;·&nbsp; <b>Program:</b> CodeAlpha Data Science / AI Internship
+  <b>Author:</b> <a href="https://github.com/farhatullah119">farhatullah119</a> &nbsp;·&nbsp; <b>Program:</b> CodeAlpha Data Analysis / AI Internship
 </p>
 
 <p align="center">
