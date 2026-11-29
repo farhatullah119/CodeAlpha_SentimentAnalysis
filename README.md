@@ -9,6 +9,17 @@
   <img src="https://img.shields.io/badge/NLP-Lexicon%20%2B%20TF--IDF-2a9d8f" alt="NLP">
   <img src="https://img.shields.io/badge/CodeAlpha-Internship-e76f51" alt="CodeAlpha">
 </p>
+<p align="center">
+  <b>Author:</b> <a href="https://github.com/farhatullah119">farhatullah119</a> &nbsp;·&nbsp; <b>Program:</b> CodeAlpha Data Science / AI Internship
+</p>
+
+<p align="center">
+  <a href="#-features">Features</a> ·
+  <a href="#-results">Results</a> ·
+  <a href="#-quick-start">Quick start</a> ·
+  <a href="#-how-it-works">How it works</a> ·
+  <a href="#-author">Author</a>
+</p>
 
 ---
 
@@ -71,5 +82,10 @@ Your CSV needs a `text` column. `source`, `date` and `label` are optional (`labe
 - **Product development:** repeated complaints (broken, battery, slow) become the fix list.
 - **Social insights:** watch the trend line to see how events or campaigns move opinion.
 
----
-<p align="center">Built for the <b>CodeAlpha</b> internship · by <a href="https://github.com/farhatullah119">@farhatullah119</a></p>
+## 🛠 Tech stack
+`Python` · `pandas` · `scikit-learn` · `matplotlib` · `seaborn` · custom NLP lexicons
+
+## 👤 Author
+**farhatullah119** — [github.com/farhatullah119](https://github.com/farhatullah119)
+
+Built as part of the **CodeAlpha** internship (Task: Sentiment Analysis). If you find this useful, a ⭐ on the repo is appreciated!
