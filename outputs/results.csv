@@ -1,0 +1,893 @@
+text,source,date,label,lex_score,lex_label,emotion,ml_label
+Watching a thread about the election debate.,social_media,2026-04-24,neutral,0.0,neutral,none,neutral
+Officials to hold press conference on Auto policy.,news,2026-02-19,neutral,0.0,neutral,none,neutral
+Tech sector posts record growth as profits surge and investors celebrate.,news,2026-11-01,positive,0.75,positive,joy,positive
+Tech leaders praised for successful launch and improved outlook.,news,2026-06-12,positive,0.75,positive,none,positive
+Board of Healthcare firm meets Thursday to discuss regulations.,news,2026-02-02,neutral,0.0,neutral,none,neutral
+"Really bad quality, the vacuum arrived damaged and slow to respond. Not recommended.",amazon_review,2025-12-01,negative,-0.82,negative,trust,negative
+Worst smartwatch ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2026-01-25,negative,-0.8,negative,anger,negative
+"Terrible blender. Broke after two days, total waste of money.",amazon_review,2026-03-23,negative,-0.6666666666666666,negative,anger,negative
+"Scary news about the new phone, I fear this is going to get much worse.",social_media,2026-07-26,negative,-0.6666666666666666,negative,fear,negative
+Worst vacuum ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2026-03-29,negative,-0.8,negative,anger,negative
+Officials to hold press conference on Banking policy.,news,2026-03-01,neutral,0.0,neutral,none,neutral
+Board of Auto firm meets Thursday to discuss regulations.,news,2026-08-09,neutral,0.0,neutral,none,neutral
+"Fantastic value, the headphones exceeded my expectations. Five stars!",amazon_review,2026-04-20,positive,0.5,positive,joy,positive
+"Scary news about the electric car launch, I fear this is going to get much worse.",social_media,2026-07-15,negative,-0.6666666666666666,negative,fear,negative
+The keyboard is awful and the battery died quickly. Very disappointed.,amazon_review,2026-06-27,negative,-0.825,negative,sadness,negative
+The vacuum arrived on Tuesday in a standard box.,amazon_review,2026-04-07,neutral,0.0,neutral,none,neutral
+Energy companies release quarterly schedule for next week.,news,2025-12-22,neutral,0.0,neutral,none,neutral
+The backpack is black and about the size I expected.,amazon_review,2026-03-30,neutral,0.0,neutral,none,neutral
+"Just tried the new phone and I'm thrilled, wow what a great experience!",social_media,2026-08-23,positive,0.6666666666666666,positive,joy,positive
+"the streaming service was fantastic today, so happy and impressed!",social_media,2026-03-06,positive,0.7333333333333334,positive,joy,positive
+"Just tried the city transit and I'm thrilled, wow what a great experience!",social_media,2025-12-14,positive,0.6666666666666666,positive,joy,positive
+Energy leaders praised for successful launch and improved outlook.,news,2026-07-22,positive,0.75,positive,none,positive
+"the election debate was fantastic today, so happy and impressed!",social_media,2026-03-28,positive,0.7333333333333334,positive,joy,positive
+Package contained the headphones and a short manual.,amazon_review,2026-05-18,neutral,0.0,neutral,none,neutral
+"Big win for the new phone, really pleased with how it turned out!",social_media,2026-06-16,positive,0.7666666666666666,positive,joy,positive
+Tech industry group publishes annual report.,news,2026-10-31,neutral,0.0,neutral,none,neutral
+"Terrible keyboard. Broke after two days, total waste of money.",amazon_review,2026-09-15,negative,-0.6666666666666666,negative,anger,negative
+The backpack is black and about the size I expected.,amazon_review,2025-12-17,neutral,0.0,neutral,none,neutral
+Anyone else following the new update today?,social_media,2026-01-08,neutral,0.0,neutral,none,neutral
+"Amazing keyboard, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-09-21,positive,0.8400000000000001,positive,joy,positive
+"Fantastic value, the water bottle exceeded my expectations. Five stars!",amazon_review,2026-02-03,positive,0.5,positive,joy,positive
+"Fantastic value, the camera exceeded my expectations. Five stars!",amazon_review,2026-10-25,positive,0.5,positive,joy,positive
+"Big win for the election debate, really pleased with how it turned out!",social_media,2026-11-16,positive,0.7666666666666666,positive,joy,positive
+"Scary news about the city transit, I fear this is going to get much worse.",social_media,2026-10-28,negative,-0.6666666666666666,negative,fear,negative
+Worst laptop ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2026-07-21,negative,-0.8,negative,anger,negative
+"Fantastic value, the backpack exceeded my expectations. Five stars!",amazon_review,2026-06-08,positive,0.5,positive,joy,positive
+"Honestly loving the airline right now, awesome work by the team :)",social_media,2026-08-16,positive,0.5,positive,joy,positive
+"Really bad quality, the phone case arrived damaged and slow to respond. Not recommended.",amazon_review,2026-11-12,negative,-0.82,negative,trust,negative
+Worst phone case ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2026-04-27,negative,-0.8,negative,anger,negative
+"Scary news about the delivery app, I fear this is going to get much worse.",social_media,2026-05-28,negative,-0.6666666666666666,negative,fear,negative
+Package contained the vacuum and a short manual.,amazon_review,2026-10-12,neutral,0.0,neutral,none,neutral
+Watching a thread about the new phone.,social_media,2026-10-09,neutral,0.0,neutral,none,neutral
+"Big win for the election debate, really pleased with how it turned out!",social_media,2026-02-09,positive,0.7666666666666666,positive,joy,positive
+Best smartwatch I have ever bought. Totally worth the price.,amazon_review,2026-08-07,positive,0.7999999999999999,positive,trust,positive
+Board of Auto firm meets Thursday to discuss regulations.,news,2026-08-10,neutral,0.0,neutral,none,neutral
+Worst keyboard ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2026-04-29,negative,-0.8,negative,anger,negative
+Reading about the streaming service this afternoon.,social_media,2026-05-26,neutral,0.0,neutral,none,neutral
+"Big win for the airline, really pleased with how it turned out!",social_media,2026-02-23,positive,0.7666666666666666,positive,joy,positive
+"Honestly loving the streaming service right now, awesome work by the team :)",social_media,2026-11-16,positive,0.5,positive,joy,positive
+"Worst experience with the new phone, I hate how it keeps crashing and failing.",social_media,2025-12-13,negative,-0.6666666666666666,negative,anger,negative
+Best headphones I have ever bought. Totally worth the price.,amazon_review,2026-05-15,positive,0.7999999999999999,positive,trust,positive
+"The vacuum is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-10-15,positive,0.825,positive,joy,positive
+"Amazing headphones, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-01-07,positive,0.8400000000000001,positive,joy,positive
+"Big win for the new phone, really pleased with how it turned out!",social_media,2026-06-14,positive,0.7666666666666666,positive,joy,positive
+"Amazing backpack, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-03-09,positive,0.8400000000000001,positive,joy,positive
+It is a laptop. It does what the description says.,amazon_review,2026-01-13,neutral,0.0,neutral,none,neutral
+Strong gains in Banking as new deal brings major benefits to customers.,news,2025-12-17,positive,0.75,positive,none,positive
+"Big win for the city transit, really pleased with how it turned out!",social_media,2026-11-26,positive,0.7666666666666666,positive,joy,positive
+Really impressive phone case. Easy to use and the build feels solid.,amazon_review,2025-12-30,positive,0.825,positive,trust,positive
+It is a vacuum. It does what the description says.,amazon_review,2026-11-05,neutral,0.0,neutral,none,neutral
+"Big win for the delivery app, really pleased with how it turned out!",social_media,2026-02-01,positive,0.7666666666666666,positive,joy,positive
+The phone case is black and about the size I expected.,amazon_review,2026-01-21,neutral,0.0,neutral,none,neutral
+Officials to hold press conference on Banking policy.,news,2025-12-22,neutral,0.0,neutral,none,neutral
+Absolutely love these headphones! Great quality and very comfortable.,amazon_review,2026-07-23,positive,0.95,positive,joy,positive
+"Amazing backpack, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-08-25,positive,0.8400000000000001,positive,joy,positive
+"The camera is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-07-15,positive,0.825,positive,joy,positive
+Retail sector posts record growth as profits surge and investors celebrate.,news,2026-07-11,positive,0.75,positive,joy,positive
+"Really bad quality, the phone case arrived damaged and slow to respond. Not recommended.",amazon_review,2026-07-12,negative,-0.82,negative,trust,negative
+Reading about the election debate this afternoon.,social_media,2026-09-30,neutral,0.0,neutral,none,neutral
+"Just tried the new update and I'm thrilled, wow what a great experience!",social_media,2026-04-21,positive,0.6666666666666666,positive,joy,positive
+Board of Energy firm meets Thursday to discuss regulations.,news,2026-08-03,neutral,0.0,neutral,none,neutral
+Energy outage causes delays and anger among thousands of customers.,news,2025-12-24,negative,0.0,neutral,none,negative
+Strong gains in Banking as new deal brings major benefits to customers.,news,2026-01-28,positive,0.75,positive,none,positive
+Energy sector posts record growth as profits surge and investors celebrate.,news,2026-02-10,positive,0.75,positive,joy,positive
+Absolutely love these laptop! Great quality and very comfortable.,amazon_review,2026-09-14,positive,0.95,positive,joy,positive
+"Tech firm announces breakthrough, boosting hope for strong recovery.",news,2025-12-12,positive,0.75,positive,surprise,positive
+Anyone else following the election debate today?,social_media,2026-06-15,neutral,0.0,neutral,none,neutral
+"Terrible phone case. Broke after two days, total waste of money.",amazon_review,2026-03-28,negative,-0.6666666666666666,negative,anger,negative
+Tech sector posts record growth as profits surge and investors celebrate.,news,2026-06-15,positive,0.75,positive,joy,positive
+the streaming service is trending in my feed right now.,social_media,2026-08-05,neutral,0.0,neutral,none,neutral
+Worst vacuum ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2026-09-23,negative,-0.8,negative,anger,negative
+"Honestly loving the new phone right now, awesome work by the team :)",social_media,2025-12-10,positive,0.5,positive,joy,positive
+Really impressive water bottle. Easy to use and the build feels solid.,amazon_review,2026-08-29,positive,0.825,positive,trust,positive
+Banking stocks drop amid crisis fears and warnings of recession.,news,2026-08-11,negative,-0.8,negative,fear,negative
+"Big win for the streaming service, really pleased with how it turned out!",social_media,2026-05-19,positive,0.7666666666666666,positive,joy,positive
+Absolutely love these water bottle! Great quality and very comfortable.,amazon_review,2026-05-01,positive,0.95,positive,joy,positive
+It is a water bottle. It does what the description says.,amazon_review,2026-02-23,neutral,0.0,neutral,none,neutral
+Best laptop I have ever bought. Totally worth the price.,amazon_review,2026-10-08,positive,0.7999999999999999,positive,trust,positive
+"Scary news about the streaming service, I fear this is going to get much worse.",social_media,2026-08-11,negative,-0.6666666666666666,negative,fear,negative
+Reading about the new update this afternoon.,social_media,2026-09-15,neutral,0.0,neutral,none,neutral
+"Healthcare firm announces breakthrough, boosting hope for strong recovery.",news,2026-01-14,positive,0.75,positive,surprise,positive
+Auto companies release quarterly schedule for next week.,news,2026-11-27,neutral,0.0,neutral,none,neutral
+"Amazing laptop, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-02-09,positive,0.8400000000000001,positive,joy,positive
+Worst headphones ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2026-03-02,negative,-0.8,negative,anger,negative
+"Really bad quality, the water bottle arrived damaged and slow to respond. Not recommended.",amazon_review,2026-05-09,negative,-0.82,negative,trust,negative
+"Big win for the airline, really pleased with how it turned out!",social_media,2026-08-21,positive,0.7666666666666666,positive,joy,positive
+Tech outage causes delays and anger among thousands of customers.,news,2026-03-26,negative,0.0,neutral,none,negative
+"The camera is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-06-10,positive,0.825,positive,joy,positive
+"Big win for the delivery app, really pleased with how it turned out!",social_media,2026-06-10,positive,0.7666666666666666,positive,joy,positive
+"Amazing smartwatch, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-08-17,positive,0.8400000000000001,positive,joy,positive
+Absolutely love these water bottle! Great quality and very comfortable.,amazon_review,2026-11-11,positive,0.95,positive,joy,positive
+"the delivery app is a disaster, so disappointed and sad about this.",social_media,2026-03-24,negative,-0.8500000000000001,negative,sadness,negative
+Really impressive laptop. Easy to use and the build feels solid.,amazon_review,2026-01-19,positive,0.9,positive,trust,positive
+Absolutely love these phone case! Great quality and very comfortable.,amazon_review,2026-09-29,positive,0.95,positive,joy,positive
+Energy outage causes delays and anger among thousands of customers.,news,2025-12-16,negative,0.0,neutral,none,negative
+"Auto firm announces breakthrough, boosting hope for strong recovery.",news,2025-12-06,positive,0.75,positive,surprise,positive
+"Amazing camera, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-04-09,positive,0.8400000000000001,positive,joy,positive
+the airline is trending in my feed right now.,social_media,2026-01-22,neutral,0.0,neutral,none,neutral
+Watching a thread about the election debate.,social_media,2026-05-08,neutral,0.0,neutral,none,neutral
+Watching a thread about the electric car launch.,social_media,2026-11-21,neutral,0.0,neutral,none,neutral
+Tech sector posts record growth as profits surge and investors celebrate.,news,2026-04-24,positive,0.75,positive,joy,positive
+Anyone else following the streaming service today?,social_media,2026-08-23,neutral,0.0,neutral,none,neutral
+"Do not buy this laptop, it is defective and support was rude.",amazon_review,2026-06-04,negative,-0.6666666666666666,negative,anger,negative
+"Terrible headphones. Broke after two days, total waste of money.",amazon_review,2026-02-24,negative,-0.6666666666666666,negative,anger,negative
+Strong gains in Energy as new deal brings major benefits to customers.,news,2026-05-17,positive,0.75,positive,none,positive
+"The phone case is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-04-17,positive,0.825,positive,joy,positive
+"Big win for the election debate, really pleased with how it turned out!",social_media,2026-11-28,positive,0.7666666666666666,positive,joy,positive
+Banking sector posts record growth as profits surge and investors celebrate.,news,2026-07-27,positive,0.75,positive,joy,positive
+"Fantastic value, the camera exceeded my expectations. Five stars!",amazon_review,2026-10-11,positive,0.5,positive,joy,positive
+Officials to hold press conference on Banking policy.,news,2026-03-07,neutral,0.0,neutral,none,neutral
+Absolutely love these blender! Great quality and very comfortable.,amazon_review,2026-03-06,positive,0.95,positive,joy,positive
+Absolutely love these keyboard! Great quality and very comfortable.,amazon_review,2026-08-02,positive,0.95,positive,joy,positive
+"Really bad quality, the camera arrived damaged and slow to respond. Not recommended.",amazon_review,2025-12-26,negative,-0.82,negative,trust,negative
+Energy sector posts record growth as profits surge and investors celebrate.,news,2026-02-24,positive,0.75,positive,joy,positive
+Absolutely love these smartwatch! Great quality and very comfortable.,amazon_review,2026-05-07,positive,0.95,positive,joy,positive
+"Terrible laptop. Broke after two days, total waste of money.",amazon_review,2026-01-28,negative,-0.6666666666666666,negative,anger,negative
+Reading about the electric car launch this afternoon.,social_media,2026-01-24,neutral,0.0,neutral,none,neutral
+"The backpack is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-05-21,positive,0.825,positive,joy,positive
+"The vacuum is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-04-13,positive,0.825,positive,joy,positive
+"the new phone was fantastic today, so happy and impressed!",social_media,2026-02-11,positive,0.7333333333333334,positive,joy,positive
+"The smartwatch is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-04-19,positive,0.825,positive,joy,positive
+"Really bad quality, the keyboard arrived damaged and slow to respond. Not recommended.",amazon_review,2026-05-20,negative,-0.82,negative,trust,negative
+It is a water bottle. It does what the description says.,amazon_review,2026-06-02,neutral,0.0,neutral,none,neutral
+"Auto company hit by scandal, layoffs and growing losses.",news,2026-08-23,negative,-0.75,negative,sadness,negative
+Watching a thread about the city transit.,social_media,2026-02-08,neutral,0.0,neutral,none,neutral
+It is a blender. It does what the description says.,amazon_review,2026-10-07,neutral,0.0,neutral,none,neutral
+Board of Tech firm meets Thursday to discuss regulations.,news,2026-09-11,neutral,0.0,neutral,none,neutral
+"Amazing keyboard, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-05-17,positive,0.8400000000000001,positive,joy,positive
+Reading about the electric car launch this afternoon.,social_media,2026-08-28,neutral,0.0,neutral,none,neutral
+"Fantastic value, the headphones exceeded my expectations. Five stars!",amazon_review,2026-10-18,positive,0.5,positive,joy,positive
+"Amazing water bottle, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-02-28,positive,0.8400000000000001,positive,joy,positive
+"the city transit is a disaster, so disappointed and sad about this.",social_media,2026-01-11,negative,-0.8500000000000001,negative,sadness,negative
+"Really bad quality, the phone case arrived damaged and slow to respond. Not recommended.",amazon_review,2026-09-23,negative,-0.82,negative,trust,negative
+"Worst experience with the city transit, I hate how it keeps crashing and failing.",social_media,2026-03-09,negative,-0.6666666666666666,negative,anger,negative
+Healthcare sector posts record growth as profits surge and investors celebrate.,news,2026-06-20,positive,0.75,positive,joy,positive
+the election debate is trending in my feed right now.,social_media,2026-01-20,neutral,0.0,neutral,none,neutral
+Energy sector posts record growth as profits surge and investors celebrate.,news,2026-09-20,positive,0.75,positive,joy,positive
+"Do not buy this smartwatch, it is defective and support was rude.",amazon_review,2025-12-13,negative,-0.6666666666666666,negative,anger,negative
+"Horrible experience, the phone case is useless and overpriced.",amazon_review,2026-03-18,negative,-0.75,negative,disgust,negative
+Package contained the keyboard and a short manual.,amazon_review,2025-12-14,neutral,0.0,neutral,none,neutral
+"Scary news about the streaming service, I fear this is going to get much worse.",social_media,2026-02-24,negative,-0.6666666666666666,negative,fear,negative
+"Honestly loving the electric car launch right now, awesome work by the team :)",social_media,2026-06-26,positive,0.5,positive,joy,positive
+"Worst experience with the streaming service, I hate how it keeps crashing and failing.",social_media,2025-12-09,negative,-0.6666666666666666,negative,anger,negative
+Watching a thread about the new phone.,social_media,2026-07-26,neutral,0.0,neutral,none,neutral
+"Retail firm announces breakthrough, boosting hope for strong recovery.",news,2026-02-14,positive,0.75,positive,surprise,positive
+Really impressive keyboard. Easy to use and the build feels solid.,amazon_review,2026-02-23,positive,0.9,positive,trust,positive
+"the new phone was fantastic today, so happy and impressed!",social_media,2026-06-05,positive,0.7333333333333334,positive,joy,positive
+Retail sector posts record growth as profits surge and investors celebrate.,news,2026-05-16,positive,0.75,positive,joy,positive
+Healthcare leaders praised for successful launch and improved outlook.,news,2026-02-28,positive,0.75,positive,none,positive
+Really impressive laptop. Easy to use and the build feels solid.,amazon_review,2026-11-15,positive,0.9,positive,trust,positive
+Really impressive keyboard. Easy to use and the build feels solid.,amazon_review,2026-11-22,positive,0.9,positive,trust,positive
+Watching a thread about the city transit.,social_media,2026-09-18,neutral,0.0,neutral,none,neutral
+"Bought the camera for my brother, I have not tried it yet.",amazon_review,2026-04-12,neutral,0.0,neutral,none,neutral
+"Tech company hit by scandal, layoffs and growing losses.",news,2026-11-07,negative,-0.75,negative,sadness,negative
+Absolutely love these backpack! Great quality and very comfortable.,amazon_review,2026-01-28,positive,0.95,positive,joy,positive
+"The water bottle is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-02-13,positive,0.825,positive,joy,positive
+"Tech firm announces breakthrough, boosting hope for strong recovery.",news,2026-03-03,positive,0.75,positive,surprise,positive
+"Do not buy this headphones, it is defective and support was rude.",amazon_review,2026-04-30,negative,-0.6666666666666666,negative,anger,negative
+"Big win for the new update, really pleased with how it turned out!",social_media,2026-01-02,positive,0.7666666666666666,positive,joy,positive
+Healthcare stocks drop amid crisis fears and warnings of recession.,news,2025-12-05,negative,-0.8,negative,fear,negative
+It is a headphones. It does what the description says.,amazon_review,2026-11-04,neutral,0.0,neutral,none,neutral
+"Honestly loving the delivery app right now, awesome work by the team :)",social_media,2026-02-17,positive,0.5,positive,joy,positive
+"Amazing water bottle, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-02-19,positive,0.8400000000000001,positive,joy,positive
+Really angry about the airline. Absolutely unacceptable and annoying.,social_media,2026-06-03,negative,-0.9333333333333332,negative,anger,negative
+"Auto company hit by scandal, layoffs and growing losses.",news,2026-01-13,negative,-0.75,negative,sadness,negative
+Watching a thread about the election debate.,social_media,2026-02-10,neutral,0.0,neutral,none,neutral
+"Fantastic value, the headphones exceeded my expectations. Five stars!",amazon_review,2026-08-09,positive,0.5,positive,joy,positive
+It is a backpack. It does what the description says.,amazon_review,2026-04-24,neutral,0.0,neutral,none,neutral
+"Amazing backpack, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-07-14,positive,0.8400000000000001,positive,joy,positive
+"Scary news about the streaming service, I fear this is going to get much worse.",social_media,2026-05-30,negative,-0.6666666666666666,negative,fear,negative
+Anyone else following the election debate today?,social_media,2025-12-12,neutral,0.0,neutral,none,neutral
+The phone case is awful and the battery died quickly. Very disappointed.,amazon_review,2025-12-06,negative,-0.825,negative,sadness,negative
+"Fantastic value, the smartwatch exceeded my expectations. Five stars!",amazon_review,2026-06-05,positive,0.5,positive,joy,positive
+Watching a thread about the delivery app.,social_media,2026-05-11,neutral,0.0,neutral,none,neutral
+Tech stocks drop amid crisis fears and warnings of recession.,news,2026-05-07,negative,-0.8,negative,fear,negative
+"Scary news about the election debate, I fear this is going to get much worse.",social_media,2026-05-06,negative,-0.6666666666666666,negative,fear,negative
+Energy companies release quarterly schedule for next week.,news,2025-12-07,neutral,0.0,neutral,none,neutral
+"Honestly loving the airline right now, awesome work by the team :)",social_media,2026-05-04,positive,0.5,positive,joy,positive
+"the election debate is a disaster, so disappointed and sad about this.",social_media,2026-09-22,negative,-0.8500000000000001,negative,sadness,negative
+the new update is trending in my feed right now.,social_media,2026-03-02,neutral,0.0,neutral,none,neutral
+Best headphones I have ever bought. Totally worth the price.,amazon_review,2026-03-27,positive,0.7999999999999999,positive,trust,positive
+"Healthcare company hit by scandal, layoffs and growing losses.",news,2026-06-21,negative,-0.75,negative,sadness,negative
+Reading about the streaming service this afternoon.,social_media,2026-01-26,neutral,0.0,neutral,none,neutral
+The keyboard is black and about the size I expected.,amazon_review,2026-05-23,neutral,0.0,neutral,none,neutral
+Best smartwatch I have ever bought. Totally worth the price.,amazon_review,2026-03-03,positive,0.7999999999999999,positive,trust,positive
+Board of Healthcare firm meets Thursday to discuss regulations.,news,2026-06-02,neutral,0.0,neutral,none,neutral
+"Worst experience with the election debate, I hate how it keeps crashing and failing.",social_media,2026-04-07,negative,-0.6666666666666666,negative,anger,negative
+The camera arrived on Tuesday in a standard box.,amazon_review,2026-01-13,neutral,0.0,neutral,none,neutral
+"Scary news about the election debate, I fear this is going to get much worse.",social_media,2026-09-10,negative,-0.6666666666666666,negative,fear,negative
+"Energy company hit by scandal, layoffs and growing losses.",news,2026-02-03,negative,-0.75,negative,sadness,negative
+Really impressive backpack. Easy to use and the build feels solid.,amazon_review,2026-07-11,positive,0.9,positive,trust,positive
+Best water bottle I have ever bought. Totally worth the price.,amazon_review,2026-09-06,positive,0.7999999999999999,positive,trust,positive
+"Just tried the delivery app and I'm thrilled, wow what a great experience!",social_media,2026-09-19,positive,0.6666666666666666,positive,joy,positive
+Strong gains in Energy as new deal brings major benefits to customers.,news,2026-01-21,positive,0.75,positive,none,positive
+Really impressive blender. Easy to use and the build feels solid.,amazon_review,2026-06-25,positive,0.9,positive,trust,positive
+"Do not buy this water bottle, it is defective and support was rude.",amazon_review,2026-09-07,negative,-0.6666666666666666,negative,anger,negative
+"Worst experience with the city transit, I hate how it keeps crashing and failing.",social_media,2026-02-27,negative,-0.6666666666666666,negative,anger,negative
+Energy industry group publishes annual report.,news,2026-08-12,neutral,0.0,neutral,none,neutral
+"Bought the smartwatch for my brother, I have not tried it yet.",amazon_review,2026-08-04,neutral,0.0,neutral,none,neutral
+"Do not buy this backpack, it is defective and support was rude.",amazon_review,2026-04-10,negative,-0.6666666666666666,negative,anger,negative
+"Honestly loving the city transit right now, awesome work by the team :)",social_media,2026-08-23,positive,0.5,positive,joy,positive
+Best water bottle I have ever bought. Totally worth the price.,amazon_review,2026-11-17,positive,0.7999999999999999,positive,trust,positive
+"Horrible experience, the water bottle is useless and overpriced.",amazon_review,2026-01-16,negative,-0.75,negative,disgust,negative
+Retail industry group publishes annual report.,news,2026-07-27,neutral,0.0,neutral,none,neutral
+"Energy firm announces breakthrough, boosting hope for strong recovery.",news,2025-12-07,positive,0.75,positive,surprise,positive
+"Retail firm announces breakthrough, boosting hope for strong recovery.",news,2026-11-25,positive,0.75,positive,surprise,positive
+"Bought the camera for my brother, I have not tried it yet.",amazon_review,2026-02-06,neutral,0.0,neutral,none,neutral
+Best smartwatch I have ever bought. Totally worth the price.,amazon_review,2026-07-29,positive,0.7999999999999999,positive,trust,positive
+"Do not buy this smartwatch, it is defective and support was rude.",amazon_review,2026-05-18,negative,-0.6666666666666666,negative,anger,negative
+Retail companies release quarterly schedule for next week.,news,2026-05-11,neutral,0.0,neutral,none,neutral
+"Do not buy this laptop, it is defective and support was rude.",amazon_review,2026-03-09,negative,-0.6666666666666666,negative,anger,negative
+Officials to hold press conference on Auto policy.,news,2026-03-16,neutral,0.0,neutral,none,neutral
+Absolutely love these camera! Great quality and very comfortable.,amazon_review,2026-02-20,positive,0.95,positive,joy,positive
+the election debate is trending in my feed right now.,social_media,2026-04-03,neutral,0.0,neutral,none,neutral
+"Big win for the delivery app, really pleased with how it turned out!",social_media,2026-04-13,positive,0.7666666666666666,positive,joy,positive
+Watching a thread about the streaming service.,social_media,2026-11-20,neutral,0.0,neutral,none,neutral
+Worst keyboard ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2026-06-29,negative,-0.8,negative,anger,negative
+Healthcare leaders praised for successful launch and improved outlook.,news,2026-11-16,positive,0.75,positive,none,positive
+Banking sector posts record growth as profits surge and investors celebrate.,news,2026-01-21,positive,0.75,positive,joy,positive
+"Tech firm announces breakthrough, boosting hope for strong recovery.",news,2026-11-23,positive,0.75,positive,surprise,positive
+"Horrible experience, the phone case is useless and overpriced.",amazon_review,2026-06-04,negative,-0.75,negative,disgust,negative
+Regulator warns of fraud as Tech firm faces collapse threat.,news,2026-07-23,negative,-0.8,negative,fear,negative
+"the city transit was fantastic today, so happy and impressed!",social_media,2026-10-30,positive,0.7333333333333334,positive,joy,positive
+The headphones is black and about the size I expected.,amazon_review,2026-11-06,neutral,0.0,neutral,none,neutral
+Tech sector posts record growth as profits surge and investors celebrate.,news,2026-05-08,positive,0.75,positive,joy,positive
+Officials to hold press conference on Auto policy.,news,2025-12-01,neutral,0.0,neutral,none,neutral
+"Honestly loving the streaming service right now, awesome work by the team :)",social_media,2026-07-14,positive,0.5,positive,joy,positive
+Really angry about the new phone. Absolutely unacceptable and annoying.,social_media,2026-05-07,negative,-0.9333333333333332,negative,anger,negative
+Anyone else following the new update today?,social_media,2026-09-04,neutral,0.0,neutral,none,neutral
+"the streaming service was fantastic today, so happy and impressed!",social_media,2026-05-14,positive,0.7333333333333334,positive,joy,positive
+"Just tried the city transit and I'm thrilled, wow what a great experience!",social_media,2025-12-20,positive,0.6666666666666666,positive,joy,positive
+It is a smartwatch. It does what the description says.,amazon_review,2026-05-11,neutral,0.0,neutral,none,neutral
+"Horrible experience, the headphones is useless and overpriced.",amazon_review,2026-03-25,negative,-0.75,negative,disgust,negative
+It is a headphones. It does what the description says.,amazon_review,2026-02-08,neutral,0.0,neutral,none,neutral
+Regulator warns of fraud as Auto firm faces collapse threat.,news,2026-09-10,negative,-0.8,negative,fear,negative
+"Big win for the new update, really pleased with how it turned out!",social_media,2026-02-08,positive,0.7666666666666666,positive,joy,positive
+Best headphones I have ever bought. Totally worth the price.,amazon_review,2026-11-28,positive,0.7999999999999999,positive,trust,positive
+"Big win for the election debate, really pleased with how it turned out!",social_media,2026-01-30,positive,0.7666666666666666,positive,joy,positive
+The laptop arrived on Tuesday in a standard box.,amazon_review,2026-08-27,neutral,0.0,neutral,none,neutral
+"Fantastic value, the backpack exceeded my expectations. Five stars!",amazon_review,2026-10-24,positive,0.5,positive,joy,positive
+Anyone else following the election debate today?,social_media,2026-08-31,neutral,0.0,neutral,none,neutral
+"Just tried the airline and I'm thrilled, wow what a great experience!",social_media,2026-06-18,positive,0.6666666666666666,positive,joy,positive
+"Really bad quality, the backpack arrived damaged and slow to respond. Not recommended.",amazon_review,2026-06-14,negative,-0.82,negative,trust,negative
+Watching a thread about the city transit.,social_media,2025-12-03,neutral,0.0,neutral,none,neutral
+"Tech company hit by scandal, layoffs and growing losses.",news,2026-10-12,negative,-0.75,negative,sadness,negative
+"Just tried the streaming service and I'm thrilled, wow what a great experience!",social_media,2026-09-25,positive,0.6666666666666666,positive,joy,positive
+Tech leaders praised for successful launch and improved outlook.,news,2026-04-05,positive,0.75,positive,none,positive
+"Healthcare company hit by scandal, layoffs and growing losses.",news,2026-11-06,negative,-0.75,negative,sadness,negative
+"Banking company hit by scandal, layoffs and growing losses.",news,2026-03-20,negative,-0.75,negative,sadness,negative
+Absolutely love these vacuum! Great quality and very comfortable.,amazon_review,2026-07-04,positive,0.95,positive,joy,positive
+Really angry about the delivery app. Absolutely unacceptable and annoying.,social_media,2026-04-06,negative,-0.9333333333333332,negative,anger,negative
+"Big win for the electric car launch, really pleased with how it turned out!",social_media,2026-09-13,positive,0.7666666666666666,positive,joy,positive
+"Honestly loving the airline right now, awesome work by the team :)",social_media,2026-06-30,positive,0.5,positive,joy,positive
+"Honestly loving the new phone right now, awesome work by the team :)",social_media,2026-05-03,positive,0.5,positive,joy,positive
+Anyone else following the new phone today?,social_media,2026-01-04,neutral,0.0,neutral,none,neutral
+"The smartwatch is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-11-09,positive,0.825,positive,joy,positive
+"Bought the blender for my brother, I have not tried it yet.",amazon_review,2026-06-04,neutral,0.0,neutral,none,neutral
+The laptop arrived on Tuesday in a standard box.,amazon_review,2026-02-17,neutral,0.0,neutral,none,neutral
+"Honestly loving the election debate right now, awesome work by the team :)",social_media,2026-08-18,positive,0.5,positive,joy,positive
+"Do not buy this camera, it is defective and support was rude.",amazon_review,2026-11-05,negative,-0.6666666666666666,negative,anger,negative
+"Amazing headphones, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-06-06,positive,0.8400000000000001,positive,joy,positive
+The keyboard is black and about the size I expected.,amazon_review,2026-05-12,neutral,0.0,neutral,none,neutral
+Healthcare leaders praised for successful launch and improved outlook.,news,2026-09-20,positive,0.75,positive,none,positive
+Worst vacuum ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2026-08-06,negative,-0.8,negative,anger,negative
+Really impressive water bottle. Easy to use and the build feels solid.,amazon_review,2026-10-18,positive,0.825,positive,trust,positive
+Regulator warns of fraud as Healthcare firm faces collapse threat.,news,2026-06-30,negative,-0.8,negative,fear,negative
+It is a headphones. It does what the description says.,amazon_review,2025-12-16,neutral,0.0,neutral,none,neutral
+It is a phone case. It does what the description says.,amazon_review,2026-08-18,neutral,0.0,neutral,none,neutral
+"the streaming service is a disaster, so disappointed and sad about this.",social_media,2026-04-13,negative,-0.8500000000000001,negative,sadness,negative
+"Healthcare firm announces breakthrough, boosting hope for strong recovery.",news,2026-01-25,positive,0.75,positive,surprise,positive
+Absolutely love these backpack! Great quality and very comfortable.,amazon_review,2026-08-17,positive,0.95,positive,joy,positive
+Really impressive smartwatch. Easy to use and the build feels solid.,amazon_review,2026-06-30,positive,0.9,positive,trust,positive
+Reading about the new phone this afternoon.,social_media,2026-09-08,neutral,0.0,neutral,none,neutral
+Strong gains in Auto as new deal brings major benefits to customers.,news,2026-03-13,positive,0.75,positive,none,positive
+"Fantastic value, the camera exceeded my expectations. Five stars!",amazon_review,2026-09-14,positive,0.5,positive,joy,positive
+"The laptop is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-09-25,positive,0.825,positive,joy,positive
+"Fantastic value, the keyboard exceeded my expectations. Five stars!",amazon_review,2026-11-24,positive,0.5,positive,joy,positive
+Retail companies release quarterly schedule for next week.,news,2026-08-27,neutral,0.0,neutral,none,neutral
+"Big win for the new update, really pleased with how it turned out!",social_media,2025-12-16,positive,0.7666666666666666,positive,joy,positive
+"Honestly loving the airline right now, awesome work by the team :)",social_media,2025-12-28,positive,0.5,positive,joy,positive
+"Really bad quality, the water bottle arrived damaged and slow to respond. Not recommended.",amazon_review,2026-07-18,negative,-0.82,negative,trust,negative
+"Horrible experience, the water bottle is useless and overpriced.",amazon_review,2026-04-25,negative,-0.75,negative,disgust,negative
+It is a keyboard. It does what the description says.,amazon_review,2026-11-04,neutral,0.0,neutral,none,neutral
+"Really bad quality, the headphones arrived damaged and slow to respond. Not recommended.",amazon_review,2026-10-11,negative,-0.82,negative,trust,negative
+Really angry about the streaming service. Absolutely unacceptable and annoying.,social_media,2026-10-01,negative,-0.9333333333333332,negative,anger,negative
+"Big win for the new phone, really pleased with how it turned out!",social_media,2026-08-26,positive,0.7666666666666666,positive,joy,positive
+Worst water bottle ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2026-01-22,negative,-0.8,negative,anger,negative
+"Honestly loving the city transit right now, awesome work by the team :)",social_media,2026-06-10,positive,0.5,positive,joy,positive
+"the election debate was fantastic today, so happy and impressed!",social_media,2026-07-24,positive,0.7333333333333334,positive,joy,positive
+It is a backpack. It does what the description says.,amazon_review,2026-08-14,neutral,0.0,neutral,none,neutral
+"the electric car launch was fantastic today, so happy and impressed!",social_media,2025-12-15,positive,0.7333333333333334,positive,joy,positive
+the airline is trending in my feed right now.,social_media,2026-08-13,neutral,0.0,neutral,none,neutral
+Board of Energy firm meets Thursday to discuss regulations.,news,2026-11-10,neutral,0.0,neutral,none,neutral
+"Fantastic value, the headphones exceeded my expectations. Five stars!",amazon_review,2026-06-23,positive,0.5,positive,joy,positive
+"Horrible experience, the camera is useless and overpriced.",amazon_review,2026-11-14,negative,-0.75,negative,disgust,negative
+"Scary news about the election debate, I fear this is going to get much worse.",social_media,2025-12-10,negative,-0.6666666666666666,negative,fear,negative
+"Do not buy this backpack, it is defective and support was rude.",amazon_review,2026-04-27,negative,-0.6666666666666666,negative,anger,negative
+"Horrible experience, the smartwatch is useless and overpriced.",amazon_review,2026-08-14,negative,-0.75,negative,disgust,negative
+It is a vacuum. It does what the description says.,amazon_review,2026-08-05,neutral,0.0,neutral,none,neutral
+"Worst experience with the new phone, I hate how it keeps crashing and failing.",social_media,2026-02-17,negative,-0.6666666666666666,negative,anger,negative
+The backpack is black and about the size I expected.,amazon_review,2026-04-15,neutral,0.0,neutral,none,neutral
+"the delivery app was fantastic today, so happy and impressed!",social_media,2025-12-24,positive,0.7333333333333334,positive,joy,positive
+"Amazing vacuum, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-11-19,positive,0.8400000000000001,positive,joy,positive
+Watching a thread about the delivery app.,social_media,2026-10-31,neutral,0.0,neutral,none,neutral
+"Just tried the city transit and I'm thrilled, wow what a great experience!",social_media,2026-09-19,positive,0.6666666666666666,positive,joy,positive
+the new update is trending in my feed right now.,social_media,2025-12-24,neutral,0.0,neutral,none,neutral
+"the new update was fantastic today, so happy and impressed!",social_media,2026-07-23,positive,0.7333333333333334,positive,joy,positive
+Auto sector posts record growth as profits surge and investors celebrate.,news,2026-07-01,positive,0.75,positive,joy,positive
+Strong gains in Auto as new deal brings major benefits to customers.,news,2026-10-29,positive,0.75,positive,none,positive
+Officials to hold press conference on Auto policy.,news,2026-09-05,neutral,0.0,neutral,none,neutral
+"Honestly loving the delivery app right now, awesome work by the team :)",social_media,2026-02-15,positive,0.5,positive,joy,positive
+"Big win for the city transit, really pleased with how it turned out!",social_media,2026-07-29,positive,0.7666666666666666,positive,joy,positive
+Retail stocks drop amid crisis fears and warnings of recession.,news,2026-07-21,negative,-0.8,negative,fear,negative
+"Really bad quality, the backpack arrived damaged and slow to respond. Not recommended.",amazon_review,2026-01-07,negative,-0.82,negative,trust,negative
+"Amazing water bottle, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-10-02,positive,0.8400000000000001,positive,joy,positive
+"Just tried the delivery app and I'm thrilled, wow what a great experience!",social_media,2026-02-01,positive,0.6666666666666666,positive,joy,positive
+Banking leaders praised for successful launch and improved outlook.,news,2026-04-23,positive,0.75,positive,none,positive
+"Honestly loving the city transit right now, awesome work by the team :)",social_media,2026-10-12,positive,0.5,positive,joy,positive
+Reading about the delivery app this afternoon.,social_media,2026-01-16,neutral,0.0,neutral,none,neutral
+Package contained the blender and a short manual.,amazon_review,2025-12-15,neutral,0.0,neutral,none,neutral
+Strong gains in Retail as new deal brings major benefits to customers.,news,2026-09-02,positive,0.75,positive,none,positive
+Really impressive vacuum. Easy to use and the build feels solid.,amazon_review,2026-08-16,positive,0.9,positive,trust,positive
+"Banking firm announces breakthrough, boosting hope for strong recovery.",news,2026-04-23,positive,0.75,positive,surprise,positive
+"Big win for the streaming service, really pleased with how it turned out!",social_media,2026-10-10,positive,0.7666666666666666,positive,joy,positive
+Really angry about the electric car launch. Absolutely unacceptable and annoying.,social_media,2026-04-26,negative,-0.9333333333333332,negative,anger,negative
+"the election debate was fantastic today, so happy and impressed!",social_media,2026-09-13,positive,0.7333333333333334,positive,joy,positive
+Energy industry group publishes annual report.,news,2026-05-07,neutral,0.0,neutral,none,neutral
+"Scary news about the streaming service, I fear this is going to get much worse.",social_media,2026-11-18,negative,-0.6666666666666666,negative,fear,negative
+"Horrible experience, the vacuum is useless and overpriced.",amazon_review,2026-04-03,negative,-0.75,negative,disgust,negative
+"The blender is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-08-22,positive,0.825,positive,joy,positive
+Energy outage causes delays and anger among thousands of customers.,news,2026-09-28,negative,0.0,neutral,none,negative
+Auto industry group publishes annual report.,news,2026-06-29,neutral,0.0,neutral,none,neutral
+Package contained the water bottle and a short manual.,amazon_review,2026-02-23,neutral,0.0,neutral,none,neutral
+Absolutely love these vacuum! Great quality and very comfortable.,amazon_review,2026-08-01,positive,0.95,positive,joy,positive
+"Horrible experience, the phone case is useless and overpriced.",amazon_review,2026-10-07,negative,-0.75,negative,disgust,negative
+Retail outage causes delays and anger among thousands of customers.,news,2026-06-02,negative,0.0,neutral,none,negative
+"Terrible headphones. Broke after two days, total waste of money.",amazon_review,2026-05-04,negative,-0.6666666666666666,negative,anger,negative
+Healthcare leaders praised for successful launch and improved outlook.,news,2026-08-17,positive,0.75,positive,none,positive
+"the delivery app is a disaster, so disappointed and sad about this.",social_media,2025-12-23,negative,-0.8500000000000001,negative,sadness,negative
+"Energy firm announces breakthrough, boosting hope for strong recovery.",news,2026-01-12,positive,0.75,positive,surprise,positive
+"Worst experience with the electric car launch, I hate how it keeps crashing and failing.",social_media,2026-08-21,negative,-0.6666666666666666,negative,anger,negative
+"Really bad quality, the camera arrived damaged and slow to respond. Not recommended.",amazon_review,2026-01-02,negative,-0.82,negative,trust,negative
+the airline is trending in my feed right now.,social_media,2026-04-09,neutral,0.0,neutral,none,neutral
+"The backpack is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-07-29,positive,0.825,positive,joy,positive
+"Amazing backpack, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-05-17,positive,0.8400000000000001,positive,joy,positive
+Really impressive camera. Easy to use and the build feels solid.,amazon_review,2026-09-11,positive,0.9,positive,trust,positive
+"the electric car launch is a disaster, so disappointed and sad about this.",social_media,2025-12-26,negative,-0.8500000000000001,negative,sadness,negative
+the streaming service is trending in my feed right now.,social_media,2026-03-14,neutral,0.0,neutral,none,neutral
+"the airline was fantastic today, so happy and impressed!",social_media,2026-11-28,positive,0.7333333333333334,positive,joy,positive
+Energy stocks drop amid crisis fears and warnings of recession.,news,2026-09-20,negative,-0.8,negative,fear,negative
+"Honestly loving the new update right now, awesome work by the team :)",social_media,2026-10-31,positive,0.5,positive,joy,positive
+"The camera is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-02-12,positive,0.825,positive,joy,positive
+Absolutely love these smartwatch! Great quality and very comfortable.,amazon_review,2026-09-08,positive,0.95,positive,joy,positive
+Retail sector posts record growth as profits surge and investors celebrate.,news,2026-07-20,positive,0.75,positive,joy,positive
+Tech industry group publishes annual report.,news,2026-01-17,neutral,0.0,neutral,none,neutral
+"Just tried the election debate and I'm thrilled, wow what a great experience!",social_media,2026-07-21,positive,0.6666666666666666,positive,joy,positive
+Auto stocks drop amid crisis fears and warnings of recession.,news,2026-01-04,negative,-0.8,negative,fear,negative
+Anyone else following the streaming service today?,social_media,2026-03-25,neutral,0.0,neutral,none,neutral
+"Just tried the electric car launch and I'm thrilled, wow what a great experience!",social_media,2026-06-21,positive,0.6666666666666666,positive,joy,positive
+the airline is trending in my feed right now.,social_media,2026-08-22,neutral,0.0,neutral,none,neutral
+"Horrible experience, the headphones is useless and overpriced.",amazon_review,2026-01-06,negative,-0.75,negative,disgust,negative
+"Bought the backpack for my brother, I have not tried it yet.",amazon_review,2026-03-19,neutral,0.0,neutral,none,neutral
+"Honestly loving the delivery app right now, awesome work by the team :)",social_media,2026-11-28,positive,0.5,positive,joy,positive
+Anyone else following the city transit today?,social_media,2026-04-01,neutral,0.0,neutral,none,neutral
+"Bought the vacuum for my brother, I have not tried it yet.",amazon_review,2026-06-23,neutral,0.0,neutral,none,neutral
+"Really bad quality, the camera arrived damaged and slow to respond. Not recommended.",amazon_review,2026-07-03,negative,-0.82,negative,trust,negative
+The smartwatch is black and about the size I expected.,amazon_review,2026-04-21,neutral,0.0,neutral,none,neutral
+Best backpack I have ever bought. Totally worth the price.,amazon_review,2026-01-18,positive,0.7999999999999999,positive,trust,positive
+It is a blender. It does what the description says.,amazon_review,2026-05-17,neutral,0.0,neutral,none,neutral
+"Amazing headphones, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-05-31,positive,0.8400000000000001,positive,joy,positive
+Auto industry group publishes annual report.,news,2026-03-14,neutral,0.0,neutral,none,neutral
+"Big win for the airline, really pleased with how it turned out!",social_media,2026-11-14,positive,0.7666666666666666,positive,joy,positive
+Really impressive backpack. Easy to use and the build feels solid.,amazon_review,2026-07-03,positive,0.9,positive,trust,positive
+"Fantastic value, the phone case exceeded my expectations. Five stars!",amazon_review,2026-04-05,positive,0.5,positive,joy,positive
+Really angry about the streaming service. Absolutely unacceptable and annoying.,social_media,2026-09-25,negative,-0.9333333333333332,negative,anger,negative
+The water bottle arrived on Tuesday in a standard box.,amazon_review,2026-02-22,neutral,0.0,neutral,none,neutral
+Reading about the delivery app this afternoon.,social_media,2026-03-07,neutral,0.0,neutral,none,neutral
+the new phone is trending in my feed right now.,social_media,2026-02-07,neutral,0.0,neutral,none,neutral
+It is a blender. It does what the description says.,amazon_review,2026-05-06,neutral,0.0,neutral,none,neutral
+Board of Auto firm meets Thursday to discuss regulations.,news,2026-05-27,neutral,0.0,neutral,none,neutral
+"Honestly loving the election debate right now, awesome work by the team :)",social_media,2026-10-20,positive,0.5,positive,joy,positive
+"Scary news about the airline, I fear this is going to get much worse.",social_media,2026-03-06,negative,-0.6666666666666666,negative,fear,negative
+"Honestly loving the electric car launch right now, awesome work by the team :)",social_media,2026-02-09,positive,0.5,positive,joy,positive
+Retail stocks drop amid crisis fears and warnings of recession.,news,2025-12-09,negative,-0.8,negative,fear,negative
+Really impressive backpack. Easy to use and the build feels solid.,amazon_review,2026-02-16,positive,0.9,positive,trust,positive
+"The smartwatch is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-07-03,positive,0.825,positive,joy,positive
+"Honestly loving the new phone right now, awesome work by the team :)",social_media,2026-04-03,positive,0.5,positive,joy,positive
+Board of Energy firm meets Thursday to discuss regulations.,news,2026-06-02,neutral,0.0,neutral,none,neutral
+"Worst experience with the streaming service, I hate how it keeps crashing and failing.",social_media,2026-07-27,negative,-0.6666666666666666,negative,anger,negative
+It is a laptop. It does what the description says.,amazon_review,2026-01-24,neutral,0.0,neutral,none,neutral
+Worst water bottle ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2026-09-19,negative,-0.8,negative,anger,negative
+"Healthcare firm announces breakthrough, boosting hope for strong recovery.",news,2026-08-11,positive,0.75,positive,surprise,positive
+"Do not buy this water bottle, it is defective and support was rude.",amazon_review,2026-07-01,negative,-0.6666666666666666,negative,anger,negative
+The laptop arrived on Tuesday in a standard box.,amazon_review,2026-03-01,neutral,0.0,neutral,none,neutral
+Really angry about the new phone. Absolutely unacceptable and annoying.,social_media,2026-06-04,negative,-0.9333333333333332,negative,anger,negative
+Retail sector posts record growth as profits surge and investors celebrate.,news,2026-07-08,positive,0.75,positive,joy,positive
+Really angry about the electric car launch. Absolutely unacceptable and annoying.,social_media,2026-08-16,negative,-0.9333333333333332,negative,anger,negative
+"Just tried the airline and I'm thrilled, wow what a great experience!",social_media,2026-04-17,positive,0.6666666666666666,positive,joy,positive
+Really impressive phone case. Easy to use and the build feels solid.,amazon_review,2026-05-21,positive,0.825,positive,trust,positive
+Worst vacuum ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2026-02-10,negative,-0.8,negative,anger,negative
+Absolutely love these vacuum! Great quality and very comfortable.,amazon_review,2026-06-22,positive,0.95,positive,joy,positive
+"The keyboard is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-11-07,positive,0.825,positive,joy,positive
+Really impressive smartwatch. Easy to use and the build feels solid.,amazon_review,2025-12-19,positive,0.9,positive,trust,positive
+Really impressive water bottle. Easy to use and the build feels solid.,amazon_review,2026-09-03,positive,0.825,positive,trust,positive
+Banking industry group publishes annual report.,news,2026-11-09,neutral,0.0,neutral,none,neutral
+Best headphones I have ever bought. Totally worth the price.,amazon_review,2026-09-04,positive,0.7999999999999999,positive,trust,positive
+"Big win for the city transit, really pleased with how it turned out!",social_media,2026-05-10,positive,0.7666666666666666,positive,joy,positive
+Regulator warns of fraud as Auto firm faces collapse threat.,news,2026-06-20,negative,-0.8,negative,fear,negative
+"Retail firm announces breakthrough, boosting hope for strong recovery.",news,2026-02-07,positive,0.75,positive,surprise,positive
+Retail stocks drop amid crisis fears and warnings of recession.,news,2026-06-17,negative,-0.8,negative,fear,negative
+"Healthcare company hit by scandal, layoffs and growing losses.",news,2025-12-05,negative,-0.75,negative,sadness,negative
+"Scary news about the new update, I fear this is going to get much worse.",social_media,2026-02-06,negative,-0.6666666666666666,negative,fear,negative
+"Just tried the airline and I'm thrilled, wow what a great experience!",social_media,2026-05-13,positive,0.6666666666666666,positive,joy,positive
+"Tech firm announces breakthrough, boosting hope for strong recovery.",news,2025-12-29,positive,0.75,positive,surprise,positive
+Worst phone case ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2026-03-17,negative,-0.8,negative,anger,negative
+Tech outage causes delays and anger among thousands of customers.,news,2026-05-01,negative,0.0,neutral,none,negative
+"the airline was fantastic today, so happy and impressed!",social_media,2026-08-16,positive,0.7333333333333334,positive,joy,positive
+It is a laptop. It does what the description says.,amazon_review,2026-04-21,neutral,0.0,neutral,none,neutral
+"Worst experience with the election debate, I hate how it keeps crashing and failing.",social_media,2026-03-11,negative,-0.6666666666666666,negative,anger,negative
+"Bought the headphones for my brother, I have not tried it yet.",amazon_review,2026-10-08,neutral,0.0,neutral,none,neutral
+The smartwatch is black and about the size I expected.,amazon_review,2026-03-13,neutral,0.0,neutral,none,neutral
+"The backpack is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-04-02,positive,0.825,positive,joy,positive
+It is a keyboard. It does what the description says.,amazon_review,2026-01-16,neutral,0.0,neutral,none,neutral
+"The backpack is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-03-15,positive,0.825,positive,joy,positive
+Board of Energy firm meets Thursday to discuss regulations.,news,2026-09-06,neutral,0.0,neutral,none,neutral
+the streaming service is trending in my feed right now.,social_media,2026-03-26,neutral,0.0,neutral,none,neutral
+"the city transit was fantastic today, so happy and impressed!",social_media,2026-11-13,positive,0.7333333333333334,positive,joy,positive
+"the electric car launch was fantastic today, so happy and impressed!",social_media,2025-12-29,positive,0.7333333333333334,positive,joy,positive
+Auto sector posts record growth as profits surge and investors celebrate.,news,2026-11-23,positive,0.75,positive,joy,positive
+"Bought the water bottle for my brother, I have not tried it yet.",amazon_review,2026-09-28,neutral,0.0,neutral,none,neutral
+"Scary news about the new phone, I fear this is going to get much worse.",social_media,2026-02-01,negative,-0.6666666666666666,negative,fear,negative
+Package contained the water bottle and a short manual.,amazon_review,2026-03-26,neutral,0.0,neutral,none,neutral
+Anyone else following the city transit today?,social_media,2026-06-01,neutral,0.0,neutral,none,neutral
+"Terrible vacuum. Broke after two days, total waste of money.",amazon_review,2026-05-26,negative,-0.6666666666666666,negative,anger,negative
+Energy outage causes delays and anger among thousands of customers.,news,2026-06-20,negative,0.0,neutral,none,negative
+"The phone case is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-01-11,positive,0.825,positive,joy,positive
+Reading about the streaming service this afternoon.,social_media,2026-06-22,neutral,0.0,neutral,none,neutral
+"Fantastic value, the phone case exceeded my expectations. Five stars!",amazon_review,2026-07-09,positive,0.5,positive,joy,positive
+Healthcare sector posts record growth as profits surge and investors celebrate.,news,2026-07-19,positive,0.75,positive,joy,positive
+Really impressive blender. Easy to use and the build feels solid.,amazon_review,2026-09-14,positive,0.9,positive,trust,positive
+"Do not buy this vacuum, it is defective and support was rude.",amazon_review,2026-03-19,negative,-0.6666666666666666,negative,anger,negative
+"the election debate is a disaster, so disappointed and sad about this.",social_media,2026-09-17,negative,-0.8500000000000001,negative,sadness,negative
+"Bought the smartwatch for my brother, I have not tried it yet.",amazon_review,2026-05-16,neutral,0.0,neutral,none,neutral
+Worst phone case ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2025-12-30,negative,-0.8,negative,anger,negative
+"Amazing water bottle, smooth and reliable. I am so happy with this purchase.",amazon_review,2025-12-24,positive,0.8400000000000001,positive,joy,positive
+Retail industry group publishes annual report.,news,2026-07-02,neutral,0.0,neutral,none,neutral
+"Honestly loving the new update right now, awesome work by the team :)",social_media,2026-04-30,positive,0.5,positive,joy,positive
+Anyone else following the city transit today?,social_media,2026-02-10,neutral,0.0,neutral,none,neutral
+"Fantastic value, the blender exceeded my expectations. Five stars!",amazon_review,2026-10-22,positive,0.5,positive,joy,positive
+Officials to hold press conference on Tech policy.,news,2026-10-17,neutral,0.0,neutral,none,neutral
+Retail companies release quarterly schedule for next week.,news,2026-01-30,neutral,0.0,neutral,none,neutral
+"Do not buy this water bottle, it is defective and support was rude.",amazon_review,2026-07-15,negative,-0.6666666666666666,negative,anger,negative
+Tech outage causes delays and anger among thousands of customers.,news,2026-09-06,negative,0.0,neutral,none,negative
+Energy companies release quarterly schedule for next week.,news,2026-08-31,neutral,0.0,neutral,none,neutral
+"The backpack is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-11-05,positive,0.825,positive,joy,positive
+Watching a thread about the delivery app.,social_media,2026-08-13,neutral,0.0,neutral,none,neutral
+"Amazing phone case, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-09-01,positive,0.8400000000000001,positive,joy,positive
+Absolutely love these smartwatch! Great quality and very comfortable.,amazon_review,2026-07-12,positive,0.95,positive,joy,positive
+Energy sector posts record growth as profits surge and investors celebrate.,news,2026-06-19,positive,0.75,positive,joy,positive
+Energy industry group publishes annual report.,news,2026-11-18,neutral,0.0,neutral,none,neutral
+Banking sector posts record growth as profits surge and investors celebrate.,news,2026-11-12,positive,0.75,positive,joy,positive
+It is a backpack. It does what the description says.,amazon_review,2026-06-16,neutral,0.0,neutral,none,neutral
+"Horrible experience, the blender is useless and overpriced.",amazon_review,2026-09-02,negative,-0.75,negative,disgust,negative
+"Big win for the new phone, really pleased with how it turned out!",social_media,2026-03-27,positive,0.7666666666666666,positive,joy,positive
+Healthcare industry group publishes annual report.,news,2026-01-15,neutral,0.0,neutral,none,neutral
+"Just tried the new update and I'm thrilled, wow what a great experience!",social_media,2026-01-09,positive,0.6666666666666666,positive,joy,positive
+"Scary news about the delivery app, I fear this is going to get much worse.",social_media,2026-01-17,negative,-0.6666666666666666,negative,fear,negative
+"the city transit was fantastic today, so happy and impressed!",social_media,2026-02-03,positive,0.7333333333333334,positive,joy,positive
+"Fantastic value, the camera exceeded my expectations. Five stars!",amazon_review,2026-11-26,positive,0.5,positive,joy,positive
+"The headphones is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-09-09,positive,0.825,positive,joy,positive
+"Bought the smartwatch for my brother, I have not tried it yet.",amazon_review,2026-03-10,neutral,0.0,neutral,none,neutral
+It is a vacuum. It does what the description says.,amazon_review,2026-04-22,neutral,0.0,neutral,none,neutral
+"The water bottle is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-09-09,positive,0.825,positive,joy,positive
+Anyone else following the airline today?,social_media,2026-10-24,neutral,0.0,neutral,none,neutral
+"Horrible experience, the smartwatch is useless and overpriced.",amazon_review,2026-05-27,negative,-0.75,negative,disgust,negative
+Energy sector posts record growth as profits surge and investors celebrate.,news,2026-08-18,positive,0.75,positive,joy,positive
+"Tech company hit by scandal, layoffs and growing losses.",news,2026-04-23,negative,-0.75,negative,sadness,negative
+"Scary news about the city transit, I fear this is going to get much worse.",social_media,2026-03-06,negative,-0.6666666666666666,negative,fear,negative
+"Horrible experience, the laptop is useless and overpriced.",amazon_review,2026-01-28,negative,-0.75,negative,disgust,negative
+Retail sector posts record growth as profits surge and investors celebrate.,news,2026-09-01,positive,0.75,positive,joy,positive
+"Do not buy this camera, it is defective and support was rude.",amazon_review,2026-05-12,negative,-0.6666666666666666,negative,anger,negative
+Regulator warns of fraud as Energy firm faces collapse threat.,news,2026-09-14,negative,-0.8,negative,fear,negative
+"Worst experience with the airline, I hate how it keeps crashing and failing.",social_media,2026-06-26,negative,-0.6666666666666666,negative,anger,negative
+Really impressive blender. Easy to use and the build feels solid.,amazon_review,2026-02-28,positive,0.9,positive,trust,positive
+"Energy firm announces breakthrough, boosting hope for strong recovery.",news,2026-10-12,positive,0.75,positive,surprise,positive
+The water bottle is black and about the size I expected.,amazon_review,2026-03-16,neutral,0.0,neutral,none,neutral
+"Scary news about the delivery app, I fear this is going to get much worse.",social_media,2025-12-16,negative,-0.6666666666666666,negative,fear,negative
+It is a vacuum. It does what the description says.,amazon_review,2026-09-06,neutral,0.0,neutral,none,neutral
+Really impressive smartwatch. Easy to use and the build feels solid.,amazon_review,2026-01-03,positive,0.9,positive,trust,positive
+"Scary news about the delivery app, I fear this is going to get much worse.",social_media,2026-06-07,negative,-0.6666666666666666,negative,fear,negative
+Strong gains in Retail as new deal brings major benefits to customers.,news,2026-04-20,positive,0.75,positive,none,positive
+"Really bad quality, the backpack arrived damaged and slow to respond. Not recommended.",amazon_review,2025-12-05,negative,-0.82,negative,trust,negative
+"Amazing water bottle, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-08-31,positive,0.8400000000000001,positive,joy,positive
+Banking leaders praised for successful launch and improved outlook.,news,2026-08-19,positive,0.75,positive,none,positive
+It is a blender. It does what the description says.,amazon_review,2026-07-22,neutral,0.0,neutral,none,neutral
+Absolutely love these blender! Great quality and very comfortable.,amazon_review,2026-05-06,positive,0.95,positive,joy,positive
+"Amazing blender, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-04-01,positive,0.8400000000000001,positive,joy,positive
+"Scary news about the delivery app, I fear this is going to get much worse.",social_media,2026-06-30,negative,-0.6666666666666666,negative,fear,negative
+It is a phone case. It does what the description says.,amazon_review,2026-02-03,neutral,0.0,neutral,none,neutral
+"the delivery app is a disaster, so disappointed and sad about this.",social_media,2026-05-14,negative,-0.8500000000000001,negative,sadness,negative
+"Banking firm announces breakthrough, boosting hope for strong recovery.",news,2026-11-24,positive,0.75,positive,surprise,positive
+Package contained the vacuum and a short manual.,amazon_review,2026-05-02,neutral,0.0,neutral,none,neutral
+the city transit is trending in my feed right now.,social_media,2026-08-01,neutral,0.0,neutral,none,neutral
+The water bottle arrived on Tuesday in a standard box.,amazon_review,2026-11-25,neutral,0.0,neutral,none,neutral
+"Amazing backpack, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-05-19,positive,0.8400000000000001,positive,joy,positive
+Really impressive blender. Easy to use and the build feels solid.,amazon_review,2026-09-30,positive,0.9,positive,trust,positive
+Worst phone case ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2025-12-24,negative,-0.8,negative,anger,negative
+"Energy company hit by scandal, layoffs and growing losses.",news,2026-02-24,negative,-0.75,negative,sadness,negative
+"Banking company hit by scandal, layoffs and growing losses.",news,2025-12-16,negative,-0.75,negative,sadness,negative
+Energy sector posts record growth as profits surge and investors celebrate.,news,2026-11-21,positive,0.75,positive,joy,positive
+"the streaming service was fantastic today, so happy and impressed!",social_media,2026-08-03,positive,0.7333333333333334,positive,joy,positive
+"Healthcare company hit by scandal, layoffs and growing losses.",news,2026-03-20,negative,-0.75,negative,sadness,negative
+Reading about the city transit this afternoon.,social_media,2026-05-15,neutral,0.0,neutral,none,neutral
+the streaming service is trending in my feed right now.,social_media,2026-03-17,neutral,0.0,neutral,none,neutral
+"Honestly loving the new update right now, awesome work by the team :)",social_media,2026-06-08,positive,0.5,positive,joy,positive
+"Worst experience with the electric car launch, I hate how it keeps crashing and failing.",social_media,2026-04-29,negative,-0.6666666666666666,negative,anger,negative
+"Just tried the city transit and I'm thrilled, wow what a great experience!",social_media,2026-05-26,positive,0.6666666666666666,positive,joy,positive
+The vacuum is black and about the size I expected.,amazon_review,2026-03-10,neutral,0.0,neutral,none,neutral
+Absolutely love these phone case! Great quality and very comfortable.,amazon_review,2026-08-08,positive,0.95,positive,joy,positive
+Reading about the city transit this afternoon.,social_media,2026-05-26,neutral,0.0,neutral,none,neutral
+"Banking firm announces breakthrough, boosting hope for strong recovery.",news,2026-06-17,positive,0.75,positive,surprise,positive
+"Horrible experience, the blender is useless and overpriced.",amazon_review,2026-09-30,negative,-0.75,negative,disgust,negative
+"Fantastic value, the phone case exceeded my expectations. Five stars!",amazon_review,2026-10-14,positive,0.5,positive,joy,positive
+"Honestly loving the city transit right now, awesome work by the team :)",social_media,2026-01-13,positive,0.5,positive,joy,positive
+"Worst experience with the election debate, I hate how it keeps crashing and failing.",social_media,2026-11-09,negative,-0.6666666666666666,negative,anger,negative
+Really impressive headphones. Easy to use and the build feels solid.,amazon_review,2026-03-22,positive,0.9,positive,trust,positive
+Retail stocks drop amid crisis fears and warnings of recession.,news,2026-01-14,negative,-0.8,negative,fear,negative
+"The blender is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-09-10,positive,0.825,positive,joy,positive
+Anyone else following the delivery app today?,social_media,2026-11-15,neutral,0.0,neutral,none,neutral
+"The keyboard is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-07-09,positive,0.825,positive,joy,positive
+"Big win for the electric car launch, really pleased with how it turned out!",social_media,2026-07-14,positive,0.7666666666666666,positive,joy,positive
+The blender arrived on Tuesday in a standard box.,amazon_review,2026-02-06,neutral,0.0,neutral,none,neutral
+"Do not buy this smartwatch, it is defective and support was rude.",amazon_review,2026-09-18,negative,-0.6666666666666666,negative,anger,negative
+"The phone case is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-09-03,positive,0.825,positive,joy,positive
+"Amazing keyboard, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-11-27,positive,0.8400000000000001,positive,joy,positive
+"the electric car launch was fantastic today, so happy and impressed!",social_media,2026-06-22,positive,0.7333333333333334,positive,joy,positive
+"Big win for the election debate, really pleased with how it turned out!",social_media,2026-01-12,positive,0.7666666666666666,positive,joy,positive
+"The vacuum is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-09-22,positive,0.825,positive,joy,positive
+"Healthcare firm announces breakthrough, boosting hope for strong recovery.",news,2026-06-21,positive,0.75,positive,surprise,positive
+The vacuum is black and about the size I expected.,amazon_review,2026-02-20,neutral,0.0,neutral,none,neutral
+"Retail firm announces breakthrough, boosting hope for strong recovery.",news,2026-01-21,positive,0.75,positive,surprise,positive
+"Fantastic value, the keyboard exceeded my expectations. Five stars!",amazon_review,2026-03-08,positive,0.5,positive,joy,positive
+"Auto company hit by scandal, layoffs and growing losses.",news,2026-10-11,negative,-0.75,negative,sadness,negative
+"Worst experience with the new phone, I hate how it keeps crashing and failing.",social_media,2026-04-02,negative,-0.6666666666666666,negative,anger,negative
+"Just tried the city transit and I'm thrilled, wow what a great experience!",social_media,2025-12-22,positive,0.6666666666666666,positive,joy,positive
+Officials to hold press conference on Banking policy.,news,2026-11-26,neutral,0.0,neutral,none,neutral
+"Do not buy this camera, it is defective and support was rude.",amazon_review,2026-10-12,negative,-0.6666666666666666,negative,anger,negative
+"Just tried the new phone and I'm thrilled, wow what a great experience!",social_media,2026-09-01,positive,0.6666666666666666,positive,joy,positive
+Package contained the water bottle and a short manual.,amazon_review,2026-09-28,neutral,0.0,neutral,none,neutral
+Anyone else following the election debate today?,social_media,2026-06-28,neutral,0.0,neutral,none,neutral
+Really impressive phone case. Easy to use and the build feels solid.,amazon_review,2026-02-19,positive,0.825,positive,trust,positive
+"Amazing keyboard, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-07-31,positive,0.8400000000000001,positive,joy,positive
+Anyone else following the streaming service today?,social_media,2026-10-10,neutral,0.0,neutral,none,neutral
+"Really bad quality, the laptop arrived damaged and slow to respond. Not recommended.",amazon_review,2026-06-25,negative,-0.82,negative,trust,negative
+Watching a thread about the airline.,social_media,2026-02-27,neutral,0.0,neutral,none,neutral
+Tech outage causes delays and anger among thousands of customers.,news,2025-12-28,negative,0.0,neutral,none,negative
+"Horrible experience, the phone case is useless and overpriced.",amazon_review,2026-10-16,negative,-0.75,negative,disgust,negative
+Really impressive keyboard. Easy to use and the build feels solid.,amazon_review,2026-01-24,positive,0.9,positive,trust,positive
+Tech companies release quarterly schedule for next week.,news,2026-11-15,neutral,0.0,neutral,none,neutral
+Really angry about the city transit. Absolutely unacceptable and annoying.,social_media,2026-01-11,negative,-0.9333333333333332,negative,anger,negative
+The smartwatch arrived on Tuesday in a standard box.,amazon_review,2026-03-31,neutral,0.0,neutral,none,neutral
+"Bought the water bottle for my brother, I have not tried it yet.",amazon_review,2025-12-21,neutral,0.0,neutral,none,neutral
+Absolutely love these backpack! Great quality and very comfortable.,amazon_review,2026-10-13,positive,0.95,positive,joy,positive
+"Just tried the electric car launch and I'm thrilled, wow what a great experience!",social_media,2026-11-04,positive,0.6666666666666666,positive,joy,positive
+Banking leaders praised for successful launch and improved outlook.,news,2026-04-27,positive,0.75,positive,none,positive
+The phone case is black and about the size I expected.,amazon_review,2026-06-10,neutral,0.0,neutral,none,neutral
+"Bought the camera for my brother, I have not tried it yet.",amazon_review,2026-04-23,neutral,0.0,neutral,none,neutral
+"Honestly loving the delivery app right now, awesome work by the team :)",social_media,2026-10-11,positive,0.5,positive,joy,positive
+"Big win for the city transit, really pleased with how it turned out!",social_media,2026-06-21,positive,0.7666666666666666,positive,joy,positive
+"Horrible experience, the water bottle is useless and overpriced.",amazon_review,2026-01-07,negative,-0.75,negative,disgust,negative
+Energy sector posts record growth as profits surge and investors celebrate.,news,2026-02-11,positive,0.75,positive,joy,positive
+Retail leaders praised for successful launch and improved outlook.,news,2026-09-16,positive,0.75,positive,none,positive
+"Do not buy this smartwatch, it is defective and support was rude.",amazon_review,2026-04-15,negative,-0.6666666666666666,negative,anger,negative
+Worst laptop ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2025-12-15,negative,-0.8,negative,anger,negative
+the city transit is trending in my feed right now.,social_media,2026-10-24,neutral,0.0,neutral,none,neutral
+Tech stocks drop amid crisis fears and warnings of recession.,news,2025-12-11,negative,-0.8,negative,fear,negative
+Board of Energy firm meets Thursday to discuss regulations.,news,2026-01-30,neutral,0.0,neutral,none,neutral
+"Scary news about the new update, I fear this is going to get much worse.",social_media,2026-03-12,negative,-0.6666666666666666,negative,fear,negative
+"Do not buy this camera, it is defective and support was rude.",amazon_review,2026-11-13,negative,-0.6666666666666666,negative,anger,negative
+Regulator warns of fraud as Retail firm faces collapse threat.,news,2026-06-21,negative,-0.8,negative,fear,negative
+"the delivery app was fantastic today, so happy and impressed!",social_media,2025-12-27,positive,0.7333333333333334,positive,joy,positive
+Absolutely love these water bottle! Great quality and very comfortable.,amazon_review,2026-09-03,positive,0.95,positive,joy,positive
+"Bought the camera for my brother, I have not tried it yet.",amazon_review,2026-03-25,neutral,0.0,neutral,none,neutral
+"Fantastic value, the camera exceeded my expectations. Five stars!",amazon_review,2026-08-29,positive,0.5,positive,joy,positive
+Reading about the election debate this afternoon.,social_media,2026-01-13,neutral,0.0,neutral,none,neutral
+Really angry about the electric car launch. Absolutely unacceptable and annoying.,social_media,2026-10-03,negative,-0.9333333333333332,negative,anger,negative
+"Bought the camera for my brother, I have not tried it yet.",amazon_review,2026-01-24,neutral,0.0,neutral,none,neutral
+Strong gains in Tech as new deal brings major benefits to customers.,news,2026-02-24,positive,0.75,positive,none,positive
+"Honestly loving the election debate right now, awesome work by the team :)",social_media,2026-03-09,positive,0.5,positive,joy,positive
+Banking companies release quarterly schedule for next week.,news,2026-10-19,neutral,0.0,neutral,none,neutral
+"Bought the smartwatch for my brother, I have not tried it yet.",amazon_review,2026-07-29,neutral,0.0,neutral,none,neutral
+"Bought the phone case for my brother, I have not tried it yet.",amazon_review,2026-06-14,neutral,0.0,neutral,none,neutral
+"Honestly loving the electric car launch right now, awesome work by the team :)",social_media,2026-08-16,positive,0.5,positive,joy,positive
+Retail stocks drop amid crisis fears and warnings of recession.,news,2026-01-08,negative,-0.8,negative,fear,negative
+It is a backpack. It does what the description says.,amazon_review,2026-01-09,neutral,0.0,neutral,none,neutral
+Banking companies release quarterly schedule for next week.,news,2026-03-02,neutral,0.0,neutral,none,neutral
+Retail outage causes delays and anger among thousands of customers.,news,2026-09-07,negative,0.0,neutral,none,negative
+Worst phone case ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2026-01-01,negative,-0.8,negative,anger,negative
+Absolutely love these vacuum! Great quality and very comfortable.,amazon_review,2026-06-27,positive,0.95,positive,joy,positive
+Board of Banking firm meets Thursday to discuss regulations.,news,2026-01-08,neutral,0.0,neutral,none,neutral
+Healthcare sector posts record growth as profits surge and investors celebrate.,news,2026-03-21,positive,0.75,positive,joy,positive
+"Banking firm announces breakthrough, boosting hope for strong recovery.",news,2026-04-29,positive,0.75,positive,surprise,positive
+Watching a thread about the delivery app.,social_media,2026-04-11,neutral,0.0,neutral,none,neutral
+Package contained the keyboard and a short manual.,amazon_review,2026-05-18,neutral,0.0,neutral,none,neutral
+"Big win for the new update, really pleased with how it turned out!",social_media,2026-03-15,positive,0.7666666666666666,positive,joy,positive
+The phone case is black and about the size I expected.,amazon_review,2026-08-03,neutral,0.0,neutral,none,neutral
+The blender arrived on Tuesday in a standard box.,amazon_review,2026-06-15,neutral,0.0,neutral,none,neutral
+The keyboard arrived on Tuesday in a standard box.,amazon_review,2026-01-16,neutral,0.0,neutral,none,neutral
+Absolutely love these keyboard! Great quality and very comfortable.,amazon_review,2025-12-31,positive,0.95,positive,joy,positive
+"Worst experience with the new update, I hate how it keeps crashing and failing.",social_media,2026-11-03,negative,-0.6666666666666666,negative,anger,negative
+The backpack arrived on Tuesday in a standard box.,amazon_review,2026-05-19,neutral,0.0,neutral,none,neutral
+"Amazing backpack, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-10-28,positive,0.8400000000000001,positive,joy,positive
+"Fantastic value, the laptop exceeded my expectations. Five stars!",amazon_review,2026-10-14,positive,0.5,positive,joy,positive
+"Tech company hit by scandal, layoffs and growing losses.",news,2026-01-12,negative,-0.75,negative,sadness,negative
+"the streaming service is a disaster, so disappointed and sad about this.",social_media,2026-06-28,negative,-0.8500000000000001,negative,sadness,negative
+"Big win for the electric car launch, really pleased with how it turned out!",social_media,2026-11-25,positive,0.7666666666666666,positive,joy,positive
+"Really bad quality, the camera arrived damaged and slow to respond. Not recommended.",amazon_review,2026-08-19,negative,-0.82,negative,trust,negative
+"Big win for the streaming service, really pleased with how it turned out!",social_media,2026-09-30,positive,0.7666666666666666,positive,joy,positive
+It is a keyboard. It does what the description says.,amazon_review,2025-12-04,neutral,0.0,neutral,none,neutral
+The blender is black and about the size I expected.,amazon_review,2026-06-14,neutral,0.0,neutral,none,neutral
+"the electric car launch is a disaster, so disappointed and sad about this.",social_media,2025-12-23,negative,-0.8500000000000001,negative,sadness,negative
+"Just tried the streaming service and I'm thrilled, wow what a great experience!",social_media,2026-07-09,positive,0.6666666666666666,positive,joy,positive
+"Big win for the city transit, really pleased with how it turned out!",social_media,2026-11-05,positive,0.7666666666666666,positive,joy,positive
+"Fantastic value, the camera exceeded my expectations. Five stars!",amazon_review,2026-06-17,positive,0.5,positive,joy,positive
+Reading about the city transit this afternoon.,social_media,2026-02-19,neutral,0.0,neutral,none,neutral
+The headphones arrived on Tuesday in a standard box.,amazon_review,2026-04-16,neutral,0.0,neutral,none,neutral
+"Scary news about the airline, I fear this is going to get much worse.",social_media,2026-03-17,negative,-0.6666666666666666,negative,fear,negative
+"Just tried the streaming service and I'm thrilled, wow what a great experience!",social_media,2026-08-23,positive,0.6666666666666666,positive,joy,positive
+"The water bottle is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-05-29,positive,0.825,positive,joy,positive
+It is a phone case. It does what the description says.,amazon_review,2026-10-27,neutral,0.0,neutral,none,neutral
+Strong gains in Banking as new deal brings major benefits to customers.,news,2026-10-15,positive,0.75,positive,none,positive
+"Bought the keyboard for my brother, I have not tried it yet.",amazon_review,2026-05-26,neutral,0.0,neutral,none,neutral
+"Bought the headphones for my brother, I have not tried it yet.",amazon_review,2026-06-27,neutral,0.0,neutral,none,neutral
+"Scary news about the streaming service, I fear this is going to get much worse.",social_media,2026-04-13,negative,-0.6666666666666666,negative,fear,negative
+"Amazing headphones, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-09-19,positive,0.8400000000000001,positive,joy,positive
+"The water bottle is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-04-08,positive,0.825,positive,joy,positive
+"The smartwatch is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-05-24,positive,0.825,positive,joy,positive
+Reading about the new phone this afternoon.,social_media,2026-08-03,neutral,0.0,neutral,none,neutral
+Banking sector posts record growth as profits surge and investors celebrate.,news,2026-03-20,positive,0.75,positive,joy,positive
+Absolutely love these camera! Great quality and very comfortable.,amazon_review,2026-11-22,positive,0.95,positive,joy,positive
+Reading about the election debate this afternoon.,social_media,2026-01-28,neutral,0.0,neutral,none,neutral
+Absolutely love these smartwatch! Great quality and very comfortable.,amazon_review,2026-01-22,positive,0.95,positive,joy,positive
+Regulator warns of fraud as Auto firm faces collapse threat.,news,2026-01-17,negative,-0.8,negative,fear,negative
+"Big win for the streaming service, really pleased with how it turned out!",social_media,2026-11-10,positive,0.7666666666666666,positive,joy,positive
+"Big win for the electric car launch, really pleased with how it turned out!",social_media,2026-10-09,positive,0.7666666666666666,positive,joy,positive
+Auto companies release quarterly schedule for next week.,news,2026-03-22,neutral,0.0,neutral,none,neutral
+Energy leaders praised for successful launch and improved outlook.,news,2026-05-25,positive,0.75,positive,none,positive
+"Bought the water bottle for my brother, I have not tried it yet.",amazon_review,2026-09-27,neutral,0.0,neutral,none,neutral
+"Big win for the airline, really pleased with how it turned out!",social_media,2026-07-09,positive,0.7666666666666666,positive,joy,positive
+Best camera I have ever bought. Totally worth the price.,amazon_review,2026-11-24,positive,0.7999999999999999,positive,trust,positive
+"Amazing phone case, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-11-27,positive,0.8400000000000001,positive,joy,positive
+Board of Auto firm meets Thursday to discuss regulations.,news,2026-06-14,neutral,0.0,neutral,none,neutral
+"The vacuum is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-11-08,positive,0.825,positive,joy,positive
+Energy leaders praised for successful launch and improved outlook.,news,2026-08-31,positive,0.75,positive,none,positive
+The water bottle arrived on Tuesday in a standard box.,amazon_review,2026-10-27,neutral,0.0,neutral,none,neutral
+Absolutely love these phone case! Great quality and very comfortable.,amazon_review,2026-08-18,positive,0.95,positive,joy,positive
+The water bottle arrived on Tuesday in a standard box.,amazon_review,2026-05-08,neutral,0.0,neutral,none,neutral
+The backpack is awful and the battery died quickly. Very disappointed.,amazon_review,2025-12-02,negative,-0.825,negative,sadness,negative
+Strong gains in Energy as new deal brings major benefits to customers.,news,2026-11-01,positive,0.75,positive,none,positive
+Best laptop I have ever bought. Totally worth the price.,amazon_review,2026-11-24,positive,0.7999999999999999,positive,trust,positive
+Retail leaders praised for successful launch and improved outlook.,news,2026-06-15,positive,0.75,positive,none,positive
+"The headphones is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-11-02,positive,0.825,positive,joy,positive
+Watching a thread about the city transit.,social_media,2026-03-05,neutral,0.0,neutral,none,neutral
+"the electric car launch was fantastic today, so happy and impressed!",social_media,2026-09-21,positive,0.7333333333333334,positive,joy,positive
+"Honestly loving the election debate right now, awesome work by the team :)",social_media,2026-11-14,positive,0.5,positive,joy,positive
+"Fantastic value, the water bottle exceeded my expectations. Five stars!",amazon_review,2026-07-27,positive,0.5,positive,joy,positive
+Tech industry group publishes annual report.,news,2026-03-01,neutral,0.0,neutral,none,neutral
+"Big win for the electric car launch, really pleased with how it turned out!",social_media,2026-09-12,positive,0.7666666666666666,positive,joy,positive
+Healthcare stocks drop amid crisis fears and warnings of recession.,news,2026-03-24,negative,-0.8,negative,fear,negative
+Retail leaders praised for successful launch and improved outlook.,news,2026-06-07,positive,0.75,positive,none,positive
+The vacuum is awful and the battery died quickly. Very disappointed.,amazon_review,2026-01-30,negative,-0.825,negative,sadness,negative
+"Really bad quality, the headphones arrived damaged and slow to respond. Not recommended.",amazon_review,2026-07-28,negative,-0.82,negative,trust,negative
+It is a phone case. It does what the description says.,amazon_review,2026-07-31,neutral,0.0,neutral,none,neutral
+the new phone is trending in my feed right now.,social_media,2026-11-12,neutral,0.0,neutral,none,neutral
+Healthcare outage causes delays and anger among thousands of customers.,news,2026-09-22,negative,0.0,neutral,none,negative
+Watching a thread about the city transit.,social_media,2026-02-04,neutral,0.0,neutral,none,neutral
+the city transit is trending in my feed right now.,social_media,2026-11-15,neutral,0.0,neutral,none,neutral
+Absolutely love these smartwatch! Great quality and very comfortable.,amazon_review,2026-04-28,positive,0.95,positive,joy,positive
+Absolutely love these vacuum! Great quality and very comfortable.,amazon_review,2026-11-12,positive,0.95,positive,joy,positive
+"Horrible experience, the laptop is useless and overpriced.",amazon_review,2025-12-28,negative,-0.75,negative,disgust,negative
+"The backpack is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-10-03,positive,0.825,positive,joy,positive
+The camera arrived on Tuesday in a standard box.,amazon_review,2025-12-17,neutral,0.0,neutral,none,neutral
+Reading about the city transit this afternoon.,social_media,2026-07-16,neutral,0.0,neutral,none,neutral
+"Bought the phone case for my brother, I have not tried it yet.",amazon_review,2026-04-16,neutral,0.0,neutral,none,neutral
+"Do not buy this smartwatch, it is defective and support was rude.",amazon_review,2026-02-15,negative,-0.6666666666666666,negative,anger,negative
+Really impressive vacuum. Easy to use and the build feels solid.,amazon_review,2026-04-07,positive,0.9,positive,trust,positive
+"Do not buy this vacuum, it is defective and support was rude.",amazon_review,2025-12-07,negative,-0.6666666666666666,negative,anger,negative
+Energy companies release quarterly schedule for next week.,news,2025-12-04,neutral,0.0,neutral,none,neutral
+"Healthcare firm announces breakthrough, boosting hope for strong recovery.",news,2026-05-07,positive,0.75,positive,surprise,positive
+"Horrible experience, the keyboard is useless and overpriced.",amazon_review,2026-02-17,negative,-0.75,negative,disgust,negative
+"the new update was fantastic today, so happy and impressed!",social_media,2026-09-13,positive,0.7333333333333334,positive,joy,positive
+the streaming service is trending in my feed right now.,social_media,2026-03-09,neutral,0.0,neutral,none,neutral
+"Amazing water bottle, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-10-01,positive,0.8400000000000001,positive,joy,positive
+the delivery app is trending in my feed right now.,social_media,2026-03-03,neutral,0.0,neutral,none,neutral
+"Worst experience with the election debate, I hate how it keeps crashing and failing.",social_media,2026-05-23,negative,-0.6666666666666666,negative,anger,negative
+Board of Auto firm meets Thursday to discuss regulations.,news,2026-02-13,neutral,0.0,neutral,none,neutral
+"Horrible experience, the camera is useless and overpriced.",amazon_review,2026-07-05,negative,-0.75,negative,disgust,negative
+The smartwatch arrived on Tuesday in a standard box.,amazon_review,2025-12-10,neutral,0.0,neutral,none,neutral
+Reading about the new update this afternoon.,social_media,2026-11-01,neutral,0.0,neutral,none,neutral
+"Horrible experience, the phone case is useless and overpriced.",amazon_review,2026-11-10,negative,-0.75,negative,disgust,negative
+"The phone case is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-03-24,positive,0.825,positive,joy,positive
+"Big win for the election debate, really pleased with how it turned out!",social_media,2026-09-25,positive,0.7666666666666666,positive,joy,positive
+"the delivery app was fantastic today, so happy and impressed!",social_media,2026-10-18,positive,0.7333333333333334,positive,joy,positive
+"Honestly loving the new phone right now, awesome work by the team :)",social_media,2026-11-04,positive,0.5,positive,joy,positive
+Retail sector posts record growth as profits surge and investors celebrate.,news,2026-09-04,positive,0.75,positive,joy,positive
+"the new phone was fantastic today, so happy and impressed!",social_media,2026-04-19,positive,0.7333333333333334,positive,joy,positive
+The backpack is awful and the battery died quickly. Very disappointed.,amazon_review,2026-03-24,negative,-0.825,negative,sadness,negative
+Best headphones I have ever bought. Totally worth the price.,amazon_review,2026-10-21,positive,0.7999999999999999,positive,trust,positive
+"Just tried the election debate and I'm thrilled, wow what a great experience!",social_media,2026-04-18,positive,0.6666666666666666,positive,joy,positive
+Watching a thread about the city transit.,social_media,2026-01-20,neutral,0.0,neutral,none,neutral
+"Honestly loving the new phone right now, awesome work by the team :)",social_media,2026-02-21,positive,0.5,positive,joy,positive
+Auto sector posts record growth as profits surge and investors celebrate.,news,2026-09-24,positive,0.75,positive,joy,positive
+Worst camera ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2026-01-02,negative,-0.8,negative,anger,negative
+Watching a thread about the city transit.,social_media,2026-06-23,neutral,0.0,neutral,none,neutral
+"Amazing phone case, smooth and reliable. I am so happy with this purchase.",amazon_review,2025-12-20,positive,0.8400000000000001,positive,joy,positive
+Package contained the camera and a short manual.,amazon_review,2026-02-07,neutral,0.0,neutral,none,neutral
+"Amazing phone case, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-09-26,positive,0.8400000000000001,positive,joy,positive
+It is a laptop. It does what the description says.,amazon_review,2026-02-18,neutral,0.0,neutral,none,neutral
+Auto sector posts record growth as profits surge and investors celebrate.,news,2026-09-30,positive,0.75,positive,joy,positive
+Auto leaders praised for successful launch and improved outlook.,news,2026-06-15,positive,0.75,positive,none,positive
+"Big win for the electric car launch, really pleased with how it turned out!",social_media,2026-07-27,positive,0.7666666666666666,positive,joy,positive
+"Bought the blender for my brother, I have not tried it yet.",amazon_review,2026-10-07,neutral,0.0,neutral,none,neutral
+Best blender I have ever bought. Totally worth the price.,amazon_review,2025-12-11,positive,0.7999999999999999,positive,trust,positive
+"Horrible experience, the laptop is useless and overpriced.",amazon_review,2026-07-03,negative,-0.75,negative,disgust,negative
+"Bought the laptop for my brother, I have not tried it yet.",amazon_review,2026-01-19,neutral,0.0,neutral,none,neutral
+Worst camera ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2026-02-22,negative,-0.8,negative,anger,negative
+Best smartwatch I have ever bought. Totally worth the price.,amazon_review,2026-08-26,positive,0.7999999999999999,positive,trust,positive
+Strong gains in Auto as new deal brings major benefits to customers.,news,2026-02-27,positive,0.75,positive,none,positive
+"Tech firm announces breakthrough, boosting hope for strong recovery.",news,2026-07-25,positive,0.75,positive,surprise,positive
+The phone case is awful and the battery died quickly. Very disappointed.,amazon_review,2026-11-28,negative,-0.825,negative,sadness,negative
+The phone case is black and about the size I expected.,amazon_review,2026-07-13,neutral,0.0,neutral,none,neutral
+Board of Auto firm meets Thursday to discuss regulations.,news,2026-05-30,neutral,0.0,neutral,none,neutral
+"Really bad quality, the blender arrived damaged and slow to respond. Not recommended.",amazon_review,2026-11-01,negative,-0.82,negative,trust,negative
+"Scary news about the streaming service, I fear this is going to get much worse.",social_media,2026-01-03,negative,-0.6666666666666666,negative,fear,negative
+Absolutely love these phone case! Great quality and very comfortable.,amazon_review,2026-10-03,positive,0.95,positive,joy,positive
+Really angry about the new phone. Absolutely unacceptable and annoying.,social_media,2026-11-09,negative,-0.9333333333333332,negative,anger,negative
+"Banking firm announces breakthrough, boosting hope for strong recovery.",news,2026-01-29,positive,0.75,positive,surprise,positive
+"the city transit is a disaster, so disappointed and sad about this.",social_media,2026-04-04,negative,-0.8500000000000001,negative,sadness,negative
+Strong gains in Energy as new deal brings major benefits to customers.,news,2026-05-10,positive,0.75,positive,none,positive
+"Big win for the new update, really pleased with how it turned out!",social_media,2025-12-09,positive,0.7666666666666666,positive,joy,positive
+"Do not buy this headphones, it is defective and support was rude.",amazon_review,2026-05-19,negative,-0.6666666666666666,negative,anger,negative
+"the streaming service was fantastic today, so happy and impressed!",social_media,2026-08-18,positive,0.7333333333333334,positive,joy,positive
+Strong gains in Auto as new deal brings major benefits to customers.,news,2026-06-09,positive,0.75,positive,none,positive
+Worst headphones ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2026-01-05,negative,-0.8,negative,anger,negative
+Package contained the headphones and a short manual.,amazon_review,2026-09-03,neutral,0.0,neutral,none,neutral
+Officials to hold press conference on Healthcare policy.,news,2026-07-03,neutral,0.0,neutral,none,neutral
+"Honestly loving the new phone right now, awesome work by the team :)",social_media,2026-02-17,positive,0.5,positive,joy,positive
+Officials to hold press conference on Auto policy.,news,2026-04-13,neutral,0.0,neutral,none,neutral
+Watching a thread about the streaming service.,social_media,2026-04-05,neutral,0.0,neutral,none,neutral
+Watching a thread about the electric car launch.,social_media,2026-04-06,neutral,0.0,neutral,none,neutral
+Worst camera ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2026-04-20,negative,-0.8,negative,anger,negative
+The phone case is black and about the size I expected.,amazon_review,2026-03-27,neutral,0.0,neutral,none,neutral
+"Big win for the electric car launch, really pleased with how it turned out!",social_media,2026-08-31,positive,0.7666666666666666,positive,joy,positive
+"Auto company hit by scandal, layoffs and growing losses.",news,2026-03-13,negative,-0.75,negative,sadness,negative
+Auto industry group publishes annual report.,news,2026-03-12,neutral,0.0,neutral,none,neutral
+The backpack arrived on Tuesday in a standard box.,amazon_review,2026-06-05,neutral,0.0,neutral,none,neutral
+"Fantastic value, the phone case exceeded my expectations. Five stars!",amazon_review,2026-04-16,positive,0.5,positive,joy,positive
+Really angry about the airline. Absolutely unacceptable and annoying.,social_media,2026-08-28,negative,-0.9333333333333332,negative,anger,negative
+"Bought the smartwatch for my brother, I have not tried it yet.",amazon_review,2026-04-22,neutral,0.0,neutral,none,neutral
+The blender is black and about the size I expected.,amazon_review,2026-05-20,neutral,0.0,neutral,none,neutral
+"Just tried the delivery app and I'm thrilled, wow what a great experience!",social_media,2026-03-16,positive,0.6666666666666666,positive,joy,positive
+"Just tried the delivery app and I'm thrilled, wow what a great experience!",social_media,2026-08-19,positive,0.6666666666666666,positive,joy,positive
+Banking stocks drop amid crisis fears and warnings of recession.,news,2026-01-09,negative,-0.8,negative,fear,negative
+"Amazing headphones, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-03-23,positive,0.8400000000000001,positive,joy,positive
+"Worst experience with the airline, I hate how it keeps crashing and failing.",social_media,2025-12-27,negative,-0.6666666666666666,negative,anger,negative
+The camera arrived on Tuesday in a standard box.,amazon_review,2025-12-23,neutral,0.0,neutral,none,neutral
+"the new phone is a disaster, so disappointed and sad about this.",social_media,2026-06-21,negative,-0.8500000000000001,negative,sadness,negative
+Tech sector posts record growth as profits surge and investors celebrate.,news,2026-09-27,positive,0.75,positive,joy,positive
+Reading about the new phone this afternoon.,social_media,2026-05-04,neutral,0.0,neutral,none,neutral
+Anyone else following the city transit today?,social_media,2026-04-16,neutral,0.0,neutral,none,neutral
+Healthcare leaders praised for successful launch and improved outlook.,news,2026-09-14,positive,0.75,positive,none,positive
+"Fantastic value, the water bottle exceeded my expectations. Five stars!",amazon_review,2026-09-09,positive,0.5,positive,joy,positive
+"Honestly loving the delivery app right now, awesome work by the team :)",social_media,2026-01-28,positive,0.5,positive,joy,positive
+Reading about the city transit this afternoon.,social_media,2026-01-01,neutral,0.0,neutral,none,neutral
+Best blender I have ever bought. Totally worth the price.,amazon_review,2026-11-19,positive,0.7999999999999999,positive,trust,positive
+"Do not buy this phone case, it is defective and support was rude.",amazon_review,2026-08-09,negative,-0.6666666666666666,negative,anger,negative
+"Big win for the electric car launch, really pleased with how it turned out!",social_media,2026-04-07,positive,0.7666666666666666,positive,joy,positive
+Reading about the city transit this afternoon.,social_media,2026-04-09,neutral,0.0,neutral,none,neutral
+"the election debate was fantastic today, so happy and impressed!",social_media,2026-11-07,positive,0.7333333333333334,positive,joy,positive
+The vacuum arrived on Tuesday in a standard box.,amazon_review,2026-09-10,neutral,0.0,neutral,none,neutral
+Worst camera ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2026-03-15,negative,-0.8,negative,anger,negative
+The blender is awful and the battery died quickly. Very disappointed.,amazon_review,2026-11-04,negative,-0.825,negative,sadness,negative
+Strong gains in Retail as new deal brings major benefits to customers.,news,2026-08-11,positive,0.75,positive,none,positive
+Package contained the phone case and a short manual.,amazon_review,2026-02-03,neutral,0.0,neutral,none,neutral
+It is a phone case. It does what the description says.,amazon_review,2026-06-28,neutral,0.0,neutral,none,neutral
+"Just tried the delivery app and I'm thrilled, wow what a great experience!",social_media,2026-04-10,positive,0.6666666666666666,positive,joy,positive
+The camera is black and about the size I expected.,amazon_review,2026-06-18,neutral,0.0,neutral,none,neutral
+"the airline is a disaster, so disappointed and sad about this.",social_media,2025-12-29,negative,-0.8500000000000001,negative,sadness,negative
+Absolutely love these backpack! Great quality and very comfortable.,amazon_review,2026-07-14,positive,0.95,positive,joy,positive
+"the election debate was fantastic today, so happy and impressed!",social_media,2026-02-07,positive,0.7333333333333334,positive,joy,positive
+"the new phone is a disaster, so disappointed and sad about this.",social_media,2026-06-26,negative,-0.8500000000000001,negative,sadness,negative
+"Retail company hit by scandal, layoffs and growing losses.",news,2026-11-22,negative,-0.75,negative,sadness,negative
+"Just tried the airline and I'm thrilled, wow what a great experience!",social_media,2026-11-27,positive,0.6666666666666666,positive,joy,positive
+"Amazing camera, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-02-03,positive,0.8400000000000001,positive,joy,positive
+It is a headphones. It does what the description says.,amazon_review,2026-03-26,neutral,0.0,neutral,none,neutral
+Really impressive laptop. Easy to use and the build feels solid.,amazon_review,2026-05-11,positive,0.9,positive,trust,positive
+It is a phone case. It does what the description says.,amazon_review,2026-06-22,neutral,0.0,neutral,none,neutral
+The keyboard arrived on Tuesday in a standard box.,amazon_review,2026-07-04,neutral,0.0,neutral,none,neutral
+"Big win for the new update, really pleased with how it turned out!",social_media,2026-11-19,positive,0.7666666666666666,positive,joy,positive
+Retail leaders praised for successful launch and improved outlook.,news,2026-05-12,positive,0.75,positive,none,positive
+The keyboard is awful and the battery died quickly. Very disappointed.,amazon_review,2025-12-01,negative,-0.825,negative,sadness,negative
+Best backpack I have ever bought. Totally worth the price.,amazon_review,2026-08-02,positive,0.7999999999999999,positive,trust,positive
+"Scary news about the election debate, I fear this is going to get much worse.",social_media,2025-12-09,negative,-0.6666666666666666,negative,fear,negative
+"Honestly loving the delivery app right now, awesome work by the team :)",social_media,2026-05-09,positive,0.5,positive,joy,positive
+"Just tried the airline and I'm thrilled, wow what a great experience!",social_media,2026-11-24,positive,0.6666666666666666,positive,joy,positive
+Board of Retail firm meets Thursday to discuss regulations.,news,2026-11-05,neutral,0.0,neutral,none,neutral
+"Just tried the electric car launch and I'm thrilled, wow what a great experience!",social_media,2026-11-14,positive,0.6666666666666666,positive,joy,positive
+"Big win for the city transit, really pleased with how it turned out!",social_media,2026-09-23,positive,0.7666666666666666,positive,joy,positive
+"Just tried the electric car launch and I'm thrilled, wow what a great experience!",social_media,2026-06-06,positive,0.6666666666666666,positive,joy,positive
+It is a camera. It does what the description says.,amazon_review,2026-04-14,neutral,0.0,neutral,none,neutral
+Regulator warns of fraud as Banking firm faces collapse threat.,news,2025-12-31,negative,-0.8,negative,fear,negative
+Anyone else following the city transit today?,social_media,2026-06-28,neutral,0.0,neutral,none,neutral
+"Really bad quality, the phone case arrived damaged and slow to respond. Not recommended.",amazon_review,2026-07-23,negative,-0.82,negative,trust,negative
+"The headphones is excellent, works perfectly and arrived fast. Highly recommend!",amazon_review,2026-10-29,positive,0.825,positive,joy,positive
+"Honestly loving the election debate right now, awesome work by the team :)",social_media,2026-08-23,positive,0.5,positive,joy,positive
+The headphones is black and about the size I expected.,amazon_review,2026-10-15,neutral,0.0,neutral,none,neutral
+"Big win for the election debate, really pleased with how it turned out!",social_media,2026-07-30,positive,0.7666666666666666,positive,joy,positive
+Really angry about the airline. Absolutely unacceptable and annoying.,social_media,2026-02-05,negative,-0.9333333333333332,negative,anger,negative
+Board of Retail firm meets Thursday to discuss regulations.,news,2026-01-22,neutral,0.0,neutral,none,neutral
+"the new update is a disaster, so disappointed and sad about this.",social_media,2026-01-21,negative,-0.8500000000000001,negative,sadness,negative
+Watching a thread about the new update.,social_media,2026-05-28,neutral,0.0,neutral,none,neutral
+the delivery app is trending in my feed right now.,social_media,2026-11-12,neutral,0.0,neutral,none,neutral
+Energy leaders praised for successful launch and improved outlook.,news,2026-01-03,positive,0.75,positive,none,positive
+"Auto company hit by scandal, layoffs and growing losses.",news,2026-08-07,negative,-0.75,negative,sadness,negative
+"Fantastic value, the camera exceeded my expectations. Five stars!",amazon_review,2026-09-08,positive,0.5,positive,joy,positive
+the streaming service is trending in my feed right now.,social_media,2026-07-17,neutral,0.0,neutral,none,neutral
+Worst laptop ever. Cheap materials and it stopped working. I want a refund.,amazon_review,2026-08-23,negative,-0.8,negative,anger,negative
+"the new phone was fantastic today, so happy and impressed!",social_media,2026-09-11,positive,0.7333333333333334,positive,joy,positive
+Retail stocks drop amid crisis fears and warnings of recession.,news,2026-10-23,negative,-0.8,negative,fear,negative
+Reading about the streaming service this afternoon.,social_media,2026-03-13,neutral,0.0,neutral,none,neutral
+Reading about the new update this afternoon.,social_media,2026-07-02,neutral,0.0,neutral,none,neutral
+Auto industry group publishes annual report.,news,2026-02-19,neutral,0.0,neutral,none,neutral
+Best water bottle I have ever bought. Totally worth the price.,amazon_review,2026-06-07,positive,0.7999999999999999,positive,trust,positive
+"Big win for the new update, really pleased with how it turned out!",social_media,2026-08-31,positive,0.7666666666666666,positive,joy,positive
+Package contained the laptop and a short manual.,amazon_review,2026-01-29,neutral,0.0,neutral,none,neutral
+Officials to hold press conference on Auto policy.,news,2026-10-01,neutral,0.0,neutral,none,neutral
+"Big win for the new phone, really pleased with how it turned out!",social_media,2026-06-12,positive,0.7666666666666666,positive,joy,positive
+"Banking company hit by scandal, layoffs and growing losses.",news,2026-09-02,negative,-0.75,negative,sadness,negative
+Energy industry group publishes annual report.,news,2025-12-14,neutral,0.0,neutral,none,neutral
+"Fantastic value, the keyboard exceeded my expectations. Five stars!",amazon_review,2026-06-18,positive,0.5,positive,joy,positive
+It is a laptop. It does what the description says.,amazon_review,2025-12-08,neutral,0.0,neutral,none,neutral
+Reading about the election debate this afternoon.,social_media,2026-01-01,neutral,0.0,neutral,none,neutral
+The laptop is awful and the battery died quickly. Very disappointed.,amazon_review,2026-06-29,negative,-0.825,negative,sadness,negative
+Officials to hold press conference on Retail policy.,news,2026-09-21,neutral,0.0,neutral,none,neutral
+It is a vacuum. It does what the description says.,amazon_review,2025-12-21,neutral,0.0,neutral,none,neutral
+Auto leaders praised for successful launch and improved outlook.,news,2025-12-01,positive,0.75,positive,none,positive
+"Worst experience with the streaming service, I hate how it keeps crashing and failing.",social_media,2026-01-03,negative,-0.6666666666666666,negative,anger,negative
+"Honestly loving the streaming service right now, awesome work by the team :)",social_media,2026-04-09,positive,0.5,positive,joy,positive
+The backpack is awful and the battery died quickly. Very disappointed.,amazon_review,2025-12-19,negative,-0.825,negative,sadness,negative
+It is a backpack. It does what the description says.,amazon_review,2026-03-19,neutral,0.0,neutral,none,neutral
+"the streaming service is a disaster, so disappointed and sad about this.",social_media,2026-01-10,negative,-0.8500000000000001,negative,sadness,negative
+The backpack arrived on Tuesday in a standard box.,amazon_review,2026-07-18,neutral,0.0,neutral,none,neutral
+Package contained the vacuum and a short manual.,amazon_review,2026-02-26,neutral,0.0,neutral,none,neutral
+"Bought the laptop for my brother, I have not tried it yet.",amazon_review,2026-05-15,neutral,0.0,neutral,none,neutral
+The keyboard arrived on Tuesday in a standard box.,amazon_review,2026-11-19,neutral,0.0,neutral,none,neutral
+The camera is black and about the size I expected.,amazon_review,2026-04-03,neutral,0.0,neutral,none,neutral
+"Scary news about the election debate, I fear this is going to get much worse.",social_media,2026-04-25,negative,-0.6666666666666666,negative,fear,negative
+"Honestly loving the airline right now, awesome work by the team :)",social_media,2026-10-13,positive,0.5,positive,joy,positive
+Package contained the keyboard and a short manual.,amazon_review,2026-02-21,neutral,0.0,neutral,none,neutral
+"Terrible vacuum. Broke after two days, total waste of money.",amazon_review,2026-10-21,negative,-0.6666666666666666,negative,anger,negative
+Watching a thread about the electric car launch.,social_media,2026-04-29,neutral,0.0,neutral,none,neutral
+"Worst experience with the city transit, I hate how it keeps crashing and failing.",social_media,2026-05-24,negative,-0.6666666666666666,negative,anger,negative
+Watching a thread about the new phone.,social_media,2026-06-22,neutral,0.0,neutral,none,neutral
+Officials to hold press conference on Tech policy.,news,2026-08-22,neutral,0.0,neutral,none,neutral
+"Bought the headphones for my brother, I have not tried it yet.",amazon_review,2026-09-05,neutral,0.0,neutral,none,neutral
+Absolutely love these backpack! Great quality and very comfortable.,amazon_review,2026-10-16,positive,0.95,positive,joy,positive
+Strong gains in Banking as new deal brings major benefits to customers.,news,2026-08-27,positive,0.75,positive,none,positive
+"Scary news about the delivery app, I fear this is going to get much worse.",social_media,2026-05-12,negative,-0.6666666666666666,negative,fear,negative
+"Amazing camera, smooth and reliable. I am so happy with this purchase.",amazon_review,2026-06-08,positive,0.8400000000000001,positive,joy,positive
+The camera is black and about the size I expected.,amazon_review,2026-03-26,neutral,0.0,neutral,none,neutral
+"Scary news about the city transit, I fear this is going to get much worse.",social_media,2026-05-24,negative,-0.6666666666666666,negative,fear,negative
+Package contained the headphones and a short manual.,amazon_review,2026-01-31,neutral,0.0,neutral,none,neutral
+"Really bad quality, the blender arrived damaged and slow to respond. Not recommended.",amazon_review,2026-07-02,negative,-0.82,negative,trust,negative
+Really impressive keyboard. Easy to use and the build feels solid.,amazon_review,2026-09-02,positive,0.9,positive,trust,positive
+The water bottle is black and about the size I expected.,amazon_review,2026-05-31,neutral,0.0,neutral,none,neutral
+The phone case is black and about the size I expected.,amazon_review,2026-10-23,neutral,0.0,neutral,none,neutral
+"Just tried the election debate and I'm thrilled, wow what a great experience!",social_media,2026-10-17,positive,0.6666666666666666,positive,joy,positive
+"Honestly loving the airline right now, awesome work by the team :)",social_media,2025-12-08,positive,0.5,positive,joy,positive
+Really angry about the new update. Absolutely unacceptable and annoying.,social_media,2026-05-03,negative,-0.9333333333333332,negative,anger,negative
+"Big win for the city transit, really pleased with how it turned out!",social_media,2026-05-16,positive,0.7666666666666666,positive,joy,positive
+"Retail firm announces breakthrough, boosting hope for strong recovery.",news,2026-05-31,positive,0.75,positive,surprise,positive
+"Bought the water bottle for my brother, I have not tried it yet.",amazon_review,2026-11-10,neutral,0.0,neutral,none,neutral
