@@ -23,7 +23,7 @@
 
 ---
 
-## ✨ Features
+##  Features
 | | Feature | How |
 |---|---|---|
 | 1 | **Sentiment classification** (positive / negative / neutral) | Lexicon scoring with negation + intensifier handling, and a TF-IDF + Logistic Regression model |
@@ -32,7 +32,7 @@
 | 4 | **Public-opinion trends** | Sentiment by source, monthly trend, top words per class |
 | 5 | **Actionable insights** | Auto-generated `outputs/insights.md` for marketing, product and social research |
 
-## 📊 Results
+##  Results
 <p align="center">
   <img src="outputs/sentiment_by_source.png" width="48%" alt="Sentiment by source">
   <img src="outputs/sentiment_trend.png" width="48%" alt="Sentiment trend">
@@ -44,7 +44,7 @@
 
 Sample findings (see [`outputs/insights.md`](outputs/insights.md)): overall sentiment 44% positive / 31% neutral / 25% negative, with average sentiment improving over the year and *joy* as the most common emotion.
 
-## 🚀 Quick start
+##  Quick start
 ```bash
 git clone https://github.com/farhatullah119/CodeAlpha_SentimentAnalysis.git
 cd CodeAlpha_SentimentAnalysis
@@ -54,7 +54,7 @@ python main.py --data my_data.csv   # run on your own data
 ```
 Your CSV needs a `text` column. `source`, `date` and `label` are optional (`label` enables the ML model).
 
-## 🗂 Project structure
+##  Project structure
 ```
 ├── main.py                    # pipeline entry point
 ├── requirements.txt
@@ -67,25 +67,25 @@ Your CSV needs a `text` column. `source`, `date` and `label` are optional (`labe
 └── outputs/                   # charts, results.csv, insights.md
 ```
 
-## 🔬 How it works
+##  How it works
 1. **Clean** text (lowercase, strip URLs/mentions, normalise contractions).
 2. **Score** each text: sum of word polarities, flipped by nearby negators ("not good") and scaled by intensifiers ("very good").
 3. **Detect emotions** by matching words against emotion lexicons.
 4. **Train** TF-IDF (1–2-grams) + Logistic Regression when labels exist, and report precision/recall/F1.
 5. **Aggregate** by source and month, chart it, and write the insights file.
 
-## ⚠️ Note on the data
+##  Note on the data
 `data/sample_reviews.csv` is **synthetic** (900 template-generated texts) so the project runs offline. Because the texts are templated, the ML model reaches ~100%, which is **not** a realistic accuracy. On real data (Amazon product reviews, Sentiment140 tweets, scraped headlines) expect roughly 80–90%. Use `--data` to try real datasets.
 
-## 💡 Use cases
+##  Use cases
 - **Marketing:** amplify what customers praise; react fast to negative clusters.
 - **Product development:** repeated complaints (broken, battery, slow) become the fix list.
 - **Social insights:** watch the trend line to see how events or campaigns move opinion.
 
-## 🛠 Tech stack
+##  Tech stack
 `Python` · `pandas` · `scikit-learn` · `matplotlib` · `seaborn` · custom NLP lexicons
 
-## 👤 Author
+##  Author
 **farhatullah119** — [github.com/farhatullah119](https://github.com/farhatullah119)
 
 Built as part of the **CodeAlpha** internship (Task: Sentiment Analysis). If you find this useful, a ⭐ on the repo is appreciated!
